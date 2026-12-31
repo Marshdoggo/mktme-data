@@ -1,0 +1,4802 @@
+{
+  "schema_version": 1,
+  "universe": "sp500",
+  "universe_size": 490,
+  "asof_date": "2026-12-17",
+  "lookback_trading_days": 252,
+  "primary_rank_metric": "Annualized Sharpe",
+  "distribution": {
+    "primary_metric": {
+      "available": true,
+      "column": "Annualized Sharpe",
+      "count": 490,
+      "min": "-2.0843",
+      "median": "0.3159",
+      "max": "2.1477"
+    },
+    "daily_volatility": {
+      "available": true,
+      "column": "Daily Volatility (Std)",
+      "count": 490,
+      "min": "0.0096",
+      "median": "0.0205",
+      "max": "0.1231"
+    },
+    "rsi14": {
+      "available": false,
+      "column": "RSI(14)"
+    }
+  },
+  "extremes": {
+    "largest_drawdown": {
+      "available": true,
+      "column": "Max Drawdown",
+      "Ticker": "TTD",
+      "Name": "Trade Desk (The)",
+      "value": "-0.7028"
+    },
+    "rsi_high": {
+      "available": false,
+      "column": "RSI(14)"
+    },
+    "rsi_low": {
+      "available": false,
+      "column": "RSI(14)"
+    }
+  },
+  "leaderboard_context": {
+    "available": true,
+    "metrics": {
+      "Annualized Sharpe": {
+        "current": [
+          {
+            "ticker": "MPC",
+            "name": "Marathon Petroleum",
+            "sector": "Energy",
+            "rank": 1,
+            "previous_rank": 2,
+            "rank_change": 1,
+            "metric_value": 2.147701
+          },
+          {
+            "ticker": "VLO",
+            "name": "Valero Energy",
+            "sector": "Energy",
+            "rank": 2,
+            "previous_rank": 1,
+            "rank_change": -1,
+            "metric_value": 2.129441
+          },
+          {
+            "ticker": "PSX",
+            "name": "Phillips 66",
+            "sector": "Energy",
+            "rank": 3,
+            "previous_rank": 4,
+            "rank_change": 1,
+            "metric_value": 2.072411
+          },
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks",
+            "sector": "Information Technology",
+            "rank": 4,
+            "previous_rank": 3,
+            "rank_change": -1,
+            "metric_value": 1.942054
+          },
+          {
+            "ticker": "DGX",
+            "name": "Quest Diagnostics",
+            "sector": "Health Care",
+            "rank": 5,
+            "previous_rank": 6,
+            "rank_change": 1,
+            "metric_value": 1.939645
+          }
+        ],
+        "new_entrants": [
+          {
+            "ticker": "DGX",
+            "name": "Quest Diagnostics",
+            "sector": "Health Care",
+            "rank": 5,
+            "metric_value": 1.939645
+          }
+        ],
+        "dropouts": [
+          {
+            "ticker": "MU",
+            "name": "Micron Technology",
+            "sector": "Information Technology",
+            "rank": 5,
+            "metric_value": 1.875018
+          }
+        ],
+        "persistence": [
+          {
+            "ticker": "MPC",
+            "name": "Marathon Petroleum",
+            "sector": "Energy",
+            "days_in_top_5": 17,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "VTRS",
+            "name": "Viatris",
+            "sector": "Health Care",
+            "days_in_top_5": 17,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "TGT",
+            "name": "Target Corporation",
+            "sector": "Consumer Staples",
+            "days_in_top_5": 17,
+            "days_in_top_10": 19
+          },
+          {
+            "ticker": "VLO",
+            "name": "Valero Energy",
+            "sector": "Energy",
+            "days_in_top_5": 16,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "PSX",
+            "name": "Phillips 66",
+            "sector": "Energy",
+            "days_in_top_5": 12,
+            "days_in_top_10": 20
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 82,
+            "previous_rank": 161,
+            "rank_change": 79,
+            "metric_value": 0.986904
+          },
+          {
+            "ticker": "FANG",
+            "name": "Diamondback Energy",
+            "sector": "Energy",
+            "rank": 189,
+            "previous_rank": 231,
+            "rank_change": 42,
+            "metric_value": 0.539992
+          },
+          {
+            "ticker": "O",
+            "name": "Realty Income",
+            "sector": "Real Estate",
+            "rank": 260,
+            "previous_rank": 296,
+            "rank_change": 36,
+            "metric_value": 0.274304
+          },
+          {
+            "ticker": "MET",
+            "name": "MetLife",
+            "sector": "Financials",
+            "rank": 207,
+            "previous_rank": 240,
+            "rank_change": 33,
+            "metric_value": 0.459651
+          },
+          {
+            "ticker": "MS",
+            "name": "Morgan Stanley",
+            "sector": "Financials",
+            "rank": 315,
+            "previous_rank": 346,
+            "rank_change": 31,
+            "metric_value": 0.054478
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "TKO",
+            "name": "TKO Group Holdings",
+            "sector": "Communication Services",
+            "rank": 293,
+            "previous_rank": 238,
+            "rank_change": -55,
+            "metric_value": 0.146347
+          },
+          {
+            "ticker": "SBUX",
+            "name": "Starbucks",
+            "sector": "Consumer Discretionary",
+            "rank": 168,
+            "previous_rank": 123,
+            "rank_change": -45,
+            "metric_value": 0.647118
+          },
+          {
+            "ticker": "RL",
+            "name": "Ralph Lauren Corporation",
+            "sector": "Consumer Discretionary",
+            "rank": 279,
+            "previous_rank": 236,
+            "rank_change": -43,
+            "metric_value": 0.2226
+          },
+          {
+            "ticker": "STLD",
+            "name": "Steel Dynamics",
+            "sector": "Materials",
+            "rank": 174,
+            "previous_rank": 133,
+            "rank_change": -41,
+            "metric_value": 0.612547
+          },
+          {
+            "ticker": "MDLZ",
+            "name": "Mondelez International",
+            "sector": "Consumer Staples",
+            "rank": 159,
+            "previous_rank": 121,
+            "rank_change": -38,
+            "metric_value": 0.678651
+          }
+        ],
+        "has_previous": true
+      },
+      "Sortino Ratio": {
+        "current": [
+          {
+            "ticker": "MRNA",
+            "name": "Moderna",
+            "sector": "Health Care",
+            "rank": 1,
+            "previous_rank": 1,
+            "rank_change": 0,
+            "metric_value": 6.209476
+          },
+          {
+            "ticker": "DGX",
+            "name": "Quest Diagnostics",
+            "sector": "Health Care",
+            "rank": 2,
+            "previous_rank": 2,
+            "rank_change": 0,
+            "metric_value": 3.646357
+          },
+          {
+            "ticker": "VLO",
+            "name": "Valero Energy",
+            "sector": "Energy",
+            "rank": 3,
+            "previous_rank": 4,
+            "rank_change": 1,
+            "metric_value": 3.309058
+          },
+          {
+            "ticker": "MPC",
+            "name": "Marathon Petroleum",
+            "sector": "Energy",
+            "rank": 4,
+            "previous_rank": 7,
+            "rank_change": 3,
+            "metric_value": 3.308977
+          },
+          {
+            "ticker": "PSX",
+            "name": "Phillips 66",
+            "sector": "Energy",
+            "rank": 5,
+            "previous_rank": 6,
+            "rank_change": 1,
+            "metric_value": 3.284923
+          }
+        ],
+        "new_entrants": [
+          {
+            "ticker": "MPC",
+            "name": "Marathon Petroleum",
+            "sector": "Energy",
+            "rank": 4,
+            "metric_value": 3.308977
+          },
+          {
+            "ticker": "PSX",
+            "name": "Phillips 66",
+            "sector": "Energy",
+            "rank": 5,
+            "metric_value": 3.284923
+          }
+        ],
+        "dropouts": [
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks",
+            "sector": "Information Technology",
+            "rank": 3,
+            "metric_value": 3.237428
+          },
+          {
+            "ticker": "MU",
+            "name": "Micron Technology",
+            "sector": "Information Technology",
+            "rank": 5,
+            "metric_value": 3.042968
+          }
+        ],
+        "persistence": [
+          {
+            "ticker": "MRNA",
+            "name": "Moderna",
+            "sector": "Health Care",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "VTRS",
+            "name": "Viatris",
+            "sector": "Health Care",
+            "days_in_top_5": 15,
+            "days_in_top_10": 19
+          },
+          {
+            "ticker": "TGT",
+            "name": "Target Corporation",
+            "sector": "Consumer Staples",
+            "days_in_top_5": 15,
+            "days_in_top_10": 17
+          },
+          {
+            "ticker": "DGX",
+            "name": "Quest Diagnostics",
+            "sector": "Health Care",
+            "days_in_top_5": 13,
+            "days_in_top_10": 16
+          },
+          {
+            "ticker": "PSX",
+            "name": "Phillips 66",
+            "sector": "Energy",
+            "days_in_top_5": 8,
+            "days_in_top_10": 15
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 89,
+            "previous_rank": 165,
+            "rank_change": 76,
+            "metric_value": 1.467915
+          },
+          {
+            "ticker": "NXPI",
+            "name": "NXP Semiconductors",
+            "sector": "Information Technology",
+            "rank": 142,
+            "previous_rank": 181,
+            "rank_change": 39,
+            "metric_value": 1.073392
+          },
+          {
+            "ticker": "FANG",
+            "name": "Diamondback Energy",
+            "sector": "Energy",
+            "rank": 197,
+            "previous_rank": 235,
+            "rank_change": 38,
+            "metric_value": 0.757058
+          },
+          {
+            "ticker": "O",
+            "name": "Realty Income",
+            "sector": "Real Estate",
+            "rank": 259,
+            "previous_rank": 296,
+            "rank_change": 37,
+            "metric_value": 0.39665
+          },
+          {
+            "ticker": "OKE",
+            "name": "Oneok",
+            "sector": "Energy",
+            "rank": 118,
+            "previous_rank": 152,
+            "rank_change": 34,
+            "metric_value": 1.241297
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "TKO",
+            "name": "TKO Group Holdings",
+            "sector": "Communication Services",
+            "rank": 292,
+            "previous_rank": 237,
+            "rank_change": -55,
+            "metric_value": 0.218735
+          },
+          {
+            "ticker": "SBUX",
+            "name": "Starbucks",
+            "sector": "Consumer Discretionary",
+            "rank": 161,
+            "previous_rank": 117,
+            "rank_change": -44,
+            "metric_value": 0.999265
+          },
+          {
+            "ticker": "RL",
+            "name": "Ralph Lauren Corporation",
+            "sector": "Consumer Discretionary",
+            "rank": 273,
+            "previous_rank": 230,
+            "rank_change": -43,
+            "metric_value": 0.345634
+          },
+          {
+            "ticker": "EBAY",
+            "name": "eBay Inc.",
+            "sector": "Consumer Discretionary",
+            "rank": 162,
+            "previous_rank": 122,
+            "rank_change": -40,
+            "metric_value": 0.998202
+          },
+          {
+            "ticker": "STLD",
+            "name": "Steel Dynamics",
+            "sector": "Materials",
+            "rank": 179,
+            "previous_rank": 145,
+            "rank_change": -34,
+            "metric_value": 0.873219
+          }
+        ],
+        "has_previous": true
+      },
+      "CAGR": {
+        "current": [
+          {
+            "ticker": "MRNA",
+            "name": "Moderna",
+            "sector": "Health Care",
+            "rank": 1,
+            "previous_rank": 1,
+            "rank_change": 0,
+            "metric_value": 6.885027
+          },
+          {
+            "ticker": "MU",
+            "name": "Micron Technology",
+            "sector": "Information Technology",
+            "rank": 2,
+            "previous_rank": 2,
+            "rank_change": 0,
+            "metric_value": 2.476451
+          },
+          {
+            "ticker": "DELL",
+            "name": "Dell Technologies",
+            "sector": "Information Technology",
+            "rank": 3,
+            "previous_rank": 3,
+            "rank_change": 0,
+            "metric_value": 1.856841
+          },
+          {
+            "ticker": "AMD",
+            "name": "Advanced Micro Devices",
+            "sector": "Information Technology",
+            "rank": 4,
+            "previous_rank": 5,
+            "rank_change": 1,
+            "metric_value": 1.531847
+          },
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks",
+            "sector": "Information Technology",
+            "rank": 5,
+            "previous_rank": 4,
+            "rank_change": -1,
+            "metric_value": 1.516136
+          }
+        ],
+        "new_entrants": [],
+        "dropouts": [],
+        "persistence": [
+          {
+            "ticker": "MRNA",
+            "name": "Moderna",
+            "sector": "Health Care",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "MU",
+            "name": "Micron Technology",
+            "sector": "Information Technology",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "DELL",
+            "name": "Dell Technologies",
+            "sector": "Information Technology",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks",
+            "sector": "Information Technology",
+            "days_in_top_5": 13,
+            "days_in_top_10": 18
+          },
+          {
+            "ticker": "AMD",
+            "name": "Advanced Micro Devices",
+            "sector": "Information Technology",
+            "days_in_top_5": 10,
+            "days_in_top_10": 20
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 42,
+            "previous_rank": 119,
+            "rank_change": 77,
+            "metric_value": 0.432903
+          },
+          {
+            "ticker": "NXPI",
+            "name": "NXP Semiconductors",
+            "sector": "Information Technology",
+            "rank": 113,
+            "previous_rank": 172,
+            "rank_change": 59,
+            "metric_value": 0.229212
+          },
+          {
+            "ticker": "FANG",
+            "name": "Diamondback Energy",
+            "sector": "Energy",
+            "rank": 178,
+            "previous_rank": 225,
+            "rank_change": 47,
+            "metric_value": 0.133147
+          },
+          {
+            "ticker": "FDS",
+            "name": "FactSet",
+            "sector": "Financials",
+            "rank": 211,
+            "previous_rank": 257,
+            "rank_change": 46,
+            "metric_value": 0.08051
+          },
+          {
+            "ticker": "HPQ",
+            "name": "HP Inc.",
+            "sector": "Information Technology",
+            "rank": 109,
+            "previous_rank": 152,
+            "rank_change": 43,
+            "metric_value": 0.236864
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "TKO",
+            "name": "TKO Group Holdings",
+            "sector": "Communication Services",
+            "rank": 292,
+            "previous_rank": 233,
+            "rank_change": -59,
+            "metric_value": -0.005077
+          },
+          {
+            "ticker": "STLD",
+            "name": "Steel Dynamics",
+            "sector": "Materials",
+            "rank": 154,
+            "previous_rank": 111,
+            "rank_change": -43,
+            "metric_value": 0.173905
+          },
+          {
+            "ticker": "RL",
+            "name": "Ralph Lauren Corporation",
+            "sector": "Consumer Discretionary",
+            "rank": 274,
+            "previous_rank": 232,
+            "rank_change": -42,
+            "metric_value": 0.016089
+          },
+          {
+            "ticker": "CMG",
+            "name": "Chipotle Mexican Grill",
+            "sector": "Consumer Discretionary",
+            "rank": 357,
+            "previous_rank": 316,
+            "rank_change": -41,
+            "metric_value": -0.081095
+          },
+          {
+            "ticker": "EBAY",
+            "name": "eBay Inc.",
+            "sector": "Consumer Discretionary",
+            "rank": 141,
+            "previous_rank": 102,
+            "rank_change": -39,
+            "metric_value": 0.191721
+          }
+        ],
+        "has_previous": true
+      },
+      "Mean Daily Return": {
+        "current": [
+          {
+            "ticker": "MRNA",
+            "name": "Moderna",
+            "sector": "Health Care",
+            "rank": 1,
+            "previous_rank": 1,
+            "rank_change": 0,
+            "metric_value": 0.012587
+          },
+          {
+            "ticker": "MU",
+            "name": "Micron Technology",
+            "sector": "Information Technology",
+            "rank": 2,
+            "previous_rank": 2,
+            "rank_change": 0,
+            "metric_value": 0.006527
+          },
+          {
+            "ticker": "DELL",
+            "name": "Dell Technologies",
+            "sector": "Information Technology",
+            "rank": 3,
+            "previous_rank": 3,
+            "rank_change": 0,
+            "metric_value": 0.005623
+          },
+          {
+            "ticker": "AMD",
+            "name": "Advanced Micro Devices",
+            "sector": "Information Technology",
+            "rank": 4,
+            "previous_rank": 4,
+            "rank_change": 0,
+            "metric_value": 0.004924
+          },
+          {
+            "ticker": "WDC",
+            "name": "Western Digital",
+            "sector": "Information Technology",
+            "rank": 5,
+            "previous_rank": 5,
+            "rank_change": 0,
+            "metric_value": 0.004589
+          }
+        ],
+        "new_entrants": [],
+        "dropouts": [],
+        "persistence": [
+          {
+            "ticker": "MRNA",
+            "name": "Moderna",
+            "sector": "Health Care",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "MU",
+            "name": "Micron Technology",
+            "sector": "Information Technology",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "DELL",
+            "name": "Dell Technologies",
+            "sector": "Information Technology",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "AMD",
+            "name": "Advanced Micro Devices",
+            "sector": "Information Technology",
+            "days_in_top_5": 15,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "WDC",
+            "name": "Western Digital",
+            "sector": "Information Technology",
+            "days_in_top_5": 11,
+            "days_in_top_10": 20
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "SMCI",
+            "name": "Supermicro",
+            "sector": "Information Technology",
+            "rank": 78,
+            "previous_rank": 137,
+            "rank_change": 59,
+            "metric_value": 0.001339
+          },
+          {
+            "ticker": "MCHP",
+            "name": "Microchip Technology",
+            "sector": "Information Technology",
+            "rank": 202,
+            "previous_rank": 253,
+            "rank_change": 51,
+            "metric_value": 0.000589
+          },
+          {
+            "ticker": "FANG",
+            "name": "Diamondback Energy",
+            "sector": "Energy",
+            "rank": 174,
+            "previous_rank": 223,
+            "rank_change": 49,
+            "metric_value": 0.000726
+          },
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 42,
+            "previous_rank": 88,
+            "rank_change": 46,
+            "metric_value": 0.0019
+          },
+          {
+            "ticker": "NXPI",
+            "name": "NXP Semiconductors",
+            "sector": "Information Technology",
+            "rank": 74,
+            "previous_rank": 112,
+            "rank_change": 38,
+            "metric_value": 0.001369
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "TKO",
+            "name": "TKO Group Holdings",
+            "sector": "Communication Services",
+            "rank": 285,
+            "previous_rank": 234,
+            "rank_change": -51,
+            "metric_value": 0.00019
+          },
+          {
+            "ticker": "CMG",
+            "name": "Chipotle Mexican Grill",
+            "sector": "Consumer Discretionary",
+            "rank": 327,
+            "previous_rank": 286,
+            "rank_change": -41,
+            "metric_value": -3e-06
+          },
+          {
+            "ticker": "EL",
+            "name": "Est\u00e9e Lauder Companies (The)",
+            "sector": "Consumer Staples",
+            "rank": 254,
+            "previous_rank": 216,
+            "rank_change": -38,
+            "metric_value": 0.000354
+          },
+          {
+            "ticker": "RL",
+            "name": "Ralph Lauren Corporation",
+            "sector": "Consumer Discretionary",
+            "rank": 261,
+            "previous_rank": 224,
+            "rank_change": -37,
+            "metric_value": 0.000321
+          },
+          {
+            "ticker": "APP",
+            "name": "AppLovin",
+            "sector": "Information Technology",
+            "rank": 400,
+            "previous_rank": 365,
+            "rank_change": -35,
+            "metric_value": -0.000442
+          }
+        ],
+        "has_previous": true
+      },
+      "Daily Volatility (Std)": {
+        "current": [
+          {
+            "ticker": "BRK-B",
+            "name": "Berkshire Hathaway",
+            "sector": "Financials",
+            "rank": 1,
+            "previous_rank": 1,
+            "rank_change": 0,
+            "metric_value": 0.00957
+          },
+          {
+            "ticker": "L",
+            "name": "Loews Corporation",
+            "sector": "Financials",
+            "rank": 2,
+            "previous_rank": 2,
+            "rank_change": 0,
+            "metric_value": 0.010072
+          },
+          {
+            "ticker": "ATO",
+            "name": "Atmos Energy",
+            "sector": "Utilities",
+            "rank": 3,
+            "previous_rank": 3,
+            "rank_change": 0,
+            "metric_value": 0.010106
+          },
+          {
+            "ticker": "FE",
+            "name": "FirstEnergy",
+            "sector": "Utilities",
+            "rank": 4,
+            "previous_rank": 4,
+            "rank_change": 0,
+            "metric_value": 0.010225
+          },
+          {
+            "ticker": "REG",
+            "name": "Regency Centers",
+            "sector": "Real Estate",
+            "rank": 5,
+            "previous_rank": 5,
+            "rank_change": 0,
+            "metric_value": 0.010231
+          }
+        ],
+        "new_entrants": [],
+        "dropouts": [],
+        "persistence": [
+          {
+            "ticker": "BRK-B",
+            "name": "Berkshire Hathaway",
+            "sector": "Financials",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "L",
+            "name": "Loews Corporation",
+            "sector": "Financials",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "ATO",
+            "name": "Atmos Energy",
+            "sector": "Utilities",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "FE",
+            "name": "FirstEnergy",
+            "sector": "Utilities",
+            "days_in_top_5": 15,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "REG",
+            "name": "Regency Centers",
+            "sector": "Real Estate",
+            "days_in_top_5": 12,
+            "days_in_top_10": 20
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "FANG",
+            "name": "Diamondback Energy",
+            "sector": "Energy",
+            "rank": 267,
+            "previous_rank": 273,
+            "rank_change": 6,
+            "metric_value": 0.021345
+          },
+          {
+            "ticker": "AMT",
+            "name": "American Tower",
+            "sector": "Real Estate",
+            "rank": 173,
+            "previous_rank": 178,
+            "rank_change": 5,
+            "metric_value": 0.018262
+          },
+          {
+            "ticker": "FDS",
+            "name": "FactSet",
+            "sector": "Financials",
+            "rank": 414,
+            "previous_rank": 419,
+            "rank_change": 5,
+            "metric_value": 0.030411
+          },
+          {
+            "ticker": "CHD",
+            "name": "Church & Dwight",
+            "sector": "Consumer Staples",
+            "rank": 57,
+            "previous_rank": 61,
+            "rank_change": 4,
+            "metric_value": 0.013801
+          },
+          {
+            "ticker": "DASH",
+            "name": "DoorDash",
+            "sector": "Consumer Discretionary",
+            "rank": 406,
+            "previous_rank": 409,
+            "rank_change": 3,
+            "metric_value": 0.029936
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 417,
+            "previous_rank": 403,
+            "rank_change": -14,
+            "metric_value": 0.030565
+          },
+          {
+            "ticker": "XYL",
+            "name": "Xylem Inc.",
+            "sector": "Industrials",
+            "rank": 228,
+            "previous_rank": 218,
+            "rank_change": -10,
+            "metric_value": 0.019791
+          },
+          {
+            "ticker": "WFC",
+            "name": "Wells Fargo",
+            "sector": "Financials",
+            "rank": 130,
+            "previous_rank": 124,
+            "rank_change": -6,
+            "metric_value": 0.016689
+          },
+          {
+            "ticker": "GOOGL",
+            "name": "Alphabet Inc. (Class A)",
+            "sector": "Communication Services",
+            "rank": 286,
+            "previous_rank": 280,
+            "rank_change": -6,
+            "metric_value": 0.022004
+          },
+          {
+            "ticker": "MET",
+            "name": "MetLife",
+            "sector": "Financials",
+            "rank": 109,
+            "previous_rank": 103,
+            "rank_change": -6,
+            "metric_value": 0.01605
+          }
+        ],
+        "has_previous": true
+      },
+      "Max Drawdown": {
+        "current": [
+          {
+            "ticker": "BRK-B",
+            "name": "Berkshire Hathaway",
+            "sector": "Financials",
+            "rank": 1,
+            "previous_rank": 1,
+            "rank_change": 0,
+            "metric_value": -0.084021
+          },
+          {
+            "ticker": "KO",
+            "name": "Coca-Cola Company (The)",
+            "sector": "Consumer Staples",
+            "rank": 2,
+            "previous_rank": 2,
+            "rank_change": 0,
+            "metric_value": -0.084968
+          },
+          {
+            "ticker": "TRV",
+            "name": "Travelers Companies (The)",
+            "sector": "Financials",
+            "rank": 3,
+            "previous_rank": 3,
+            "rank_change": 0,
+            "metric_value": -0.102487
+          },
+          {
+            "ticker": "CB",
+            "name": "Chubb Limited",
+            "sector": "Financials",
+            "rank": 4,
+            "previous_rank": 4,
+            "rank_change": 0,
+            "metric_value": -0.105227
+          },
+          {
+            "ticker": "ED",
+            "name": "Consolidated Edison",
+            "sector": "Utilities",
+            "rank": 5,
+            "previous_rank": 6,
+            "rank_change": 1,
+            "metric_value": -0.114758
+          }
+        ],
+        "new_entrants": [
+          {
+            "ticker": "ED",
+            "name": "Consolidated Edison",
+            "sector": "Utilities",
+            "rank": 5,
+            "metric_value": -0.114758
+          }
+        ],
+        "dropouts": [
+          {
+            "ticker": "JNJ",
+            "name": "Johnson & Johnson",
+            "sector": "Health Care",
+            "rank": 5,
+            "metric_value": -0.112861
+          }
+        ],
+        "persistence": [
+          {
+            "ticker": "BRK-B",
+            "name": "Berkshire Hathaway",
+            "sector": "Financials",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "KO",
+            "name": "Coca-Cola Company (The)",
+            "sector": "Consumer Staples",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "TRV",
+            "name": "Travelers Companies (The)",
+            "sector": "Financials",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "CB",
+            "name": "Chubb Limited",
+            "sector": "Financials",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "JNJ",
+            "name": "Johnson & Johnson",
+            "sector": "Health Care",
+            "days_in_top_5": 14,
+            "days_in_top_10": 20
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "PAYX",
+            "name": "Paychex",
+            "sector": "Industrials",
+            "rank": 209,
+            "previous_rank": 228,
+            "rank_change": 19,
+            "metric_value": -0.255136
+          },
+          {
+            "ticker": "OMC",
+            "name": "Omnicom Group",
+            "sector": "Communication Services",
+            "rank": 87,
+            "previous_rank": 105,
+            "rank_change": 18,
+            "metric_value": -0.176218
+          },
+          {
+            "ticker": "DPZ",
+            "name": "Domino's",
+            "sector": "Consumer Discretionary",
+            "rank": 341,
+            "previous_rank": 354,
+            "rank_change": 13,
+            "metric_value": -0.344094
+          },
+          {
+            "ticker": "PAYC",
+            "name": "Paycom",
+            "sector": "Industrials",
+            "rank": 300,
+            "previous_rank": 306,
+            "rank_change": 6,
+            "metric_value": -0.313324
+          },
+          {
+            "ticker": "MET",
+            "name": "MetLife",
+            "sector": "Financials",
+            "rank": 89,
+            "previous_rank": 93,
+            "rank_change": 4,
+            "metric_value": -0.176596
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "LEN",
+            "name": "Lennar",
+            "sector": "Consumer Discretionary",
+            "rank": 439,
+            "previous_rank": 424,
+            "rank_change": -15,
+            "metric_value": -0.464077
+          },
+          {
+            "ticker": "EBAY",
+            "name": "eBay Inc.",
+            "sector": "Consumer Discretionary",
+            "rank": 143,
+            "previous_rank": 131,
+            "rank_change": -12,
+            "metric_value": -0.203915
+          },
+          {
+            "ticker": "STLD",
+            "name": "Steel Dynamics",
+            "sector": "Materials",
+            "rank": 246,
+            "previous_rank": 235,
+            "rank_change": -11,
+            "metric_value": -0.275676
+          },
+          {
+            "ticker": "GL",
+            "name": "Globe Life",
+            "sector": "Financials",
+            "rank": 207,
+            "previous_rank": 201,
+            "rank_change": -6,
+            "metric_value": -0.251263
+          },
+          {
+            "ticker": "DHI",
+            "name": "D. R. Horton",
+            "sector": "Consumer Discretionary",
+            "rank": 156,
+            "previous_rank": 152,
+            "rank_change": -4,
+            "metric_value": -0.211169
+          }
+        ],
+        "has_previous": true
+      },
+      "Downside Deviation": {
+        "current": [
+          {
+            "ticker": "BRK-B",
+            "name": "Berkshire Hathaway",
+            "sector": "Financials",
+            "rank": 1,
+            "previous_rank": 1,
+            "rank_change": 0,
+            "metric_value": 0.006481
+          },
+          {
+            "ticker": "REG",
+            "name": "Regency Centers",
+            "sector": "Real Estate",
+            "rank": 2,
+            "previous_rank": 2,
+            "rank_change": 0,
+            "metric_value": 0.006804
+          },
+          {
+            "ticker": "FRT",
+            "name": "Federal Realty Investment Trust",
+            "sector": "Real Estate",
+            "rank": 3,
+            "previous_rank": 3,
+            "rank_change": 0,
+            "metric_value": 0.006865
+          },
+          {
+            "ticker": "KIM",
+            "name": "Kimco Realty",
+            "sector": "Real Estate",
+            "rank": 4,
+            "previous_rank": 4,
+            "rank_change": 0,
+            "metric_value": 0.006944
+          },
+          {
+            "ticker": "ATO",
+            "name": "Atmos Energy",
+            "sector": "Utilities",
+            "rank": 5,
+            "previous_rank": 5,
+            "rank_change": 0,
+            "metric_value": 0.007135
+          }
+        ],
+        "new_entrants": [],
+        "dropouts": [],
+        "persistence": [
+          {
+            "ticker": "BRK-B",
+            "name": "Berkshire Hathaway",
+            "sector": "Financials",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "REG",
+            "name": "Regency Centers",
+            "sector": "Real Estate",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "FRT",
+            "name": "Federal Realty Investment Trust",
+            "sector": "Real Estate",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "KIM",
+            "name": "Kimco Realty",
+            "sector": "Real Estate",
+            "days_in_top_5": 12,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "ATO",
+            "name": "Atmos Energy",
+            "sector": "Utilities",
+            "days_in_top_5": 9,
+            "days_in_top_10": 20
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "FANG",
+            "name": "Diamondback Energy",
+            "sector": "Energy",
+            "rank": 287,
+            "previous_rank": 296,
+            "rank_change": 9,
+            "metric_value": 0.015225
+          },
+          {
+            "ticker": "COP",
+            "name": "ConocoPhillips",
+            "sector": "Energy",
+            "rank": 228,
+            "previous_rank": 234,
+            "rank_change": 6,
+            "metric_value": 0.01386
+          },
+          {
+            "ticker": "FDS",
+            "name": "FactSet",
+            "sector": "Financials",
+            "rank": 413,
+            "previous_rank": 419,
+            "rank_change": 6,
+            "metric_value": 0.020856
+          },
+          {
+            "ticker": "GNRC",
+            "name": "Generac",
+            "sector": "Industrials",
+            "rank": 446,
+            "previous_rank": 451,
+            "rank_change": 5,
+            "metric_value": 0.023641
+          },
+          {
+            "ticker": "MPC",
+            "name": "Marathon Petroleum",
+            "sector": "Energy",
+            "rank": 302,
+            "previous_rank": 307,
+            "rank_change": 5,
+            "metric_value": 0.015646
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "TKO",
+            "name": "TKO Group Holdings",
+            "sector": "Communication Services",
+            "rank": 224,
+            "previous_rank": 212,
+            "rank_change": -12,
+            "metric_value": 0.013776
+          },
+          {
+            "ticker": "LEN",
+            "name": "Lennar",
+            "sector": "Consumer Discretionary",
+            "rank": 368,
+            "previous_rank": 361,
+            "rank_change": -7,
+            "metric_value": 0.017996
+          },
+          {
+            "ticker": "HAS",
+            "name": "Hasbro",
+            "sector": "Consumer Discretionary",
+            "rank": 157,
+            "previous_rank": 150,
+            "rank_change": -7,
+            "metric_value": 0.012045
+          },
+          {
+            "ticker": "LYV",
+            "name": "Live Nation Entertainment",
+            "sector": "Communication Services",
+            "rank": 122,
+            "previous_rank": 117,
+            "rank_change": -5,
+            "metric_value": 0.011226
+          },
+          {
+            "ticker": "WST",
+            "name": "West Pharmaceutical Services",
+            "sector": "Health Care",
+            "rank": 200,
+            "previous_rank": 195,
+            "rank_change": -5,
+            "metric_value": 0.012969
+          }
+        ],
+        "has_previous": true
+      },
+      "RSI_14": {
+        "current": [
+          {
+            "ticker": "CSCO",
+            "name": "Cisco",
+            "sector": "Information Technology",
+            "rank": 1,
+            "previous_rank": 2,
+            "rank_change": 1,
+            "metric_value": 86.333161
+          },
+          {
+            "ticker": "FFIV",
+            "name": "F5, Inc.",
+            "sector": "Information Technology",
+            "rank": 2,
+            "previous_rank": 3,
+            "rank_change": 1,
+            "metric_value": 82.662635
+          },
+          {
+            "ticker": "ANET",
+            "name": "Arista Networks",
+            "sector": "Information Technology",
+            "rank": 3,
+            "previous_rank": 4,
+            "rank_change": 1,
+            "metric_value": 78.314024
+          },
+          {
+            "ticker": "AKAM",
+            "name": "Akamai Technologies",
+            "sector": "Information Technology",
+            "rank": 4,
+            "previous_rank": 5,
+            "rank_change": 1,
+            "metric_value": 76.585366
+          },
+          {
+            "ticker": "JBL",
+            "name": "Jabil",
+            "sector": "Information Technology",
+            "rank": 5,
+            "previous_rank": 7,
+            "rank_change": 2,
+            "metric_value": 75.92978
+          }
+        ],
+        "new_entrants": [
+          {
+            "ticker": "JBL",
+            "name": "Jabil",
+            "sector": "Information Technology",
+            "rank": 5,
+            "metric_value": 75.92978
+          }
+        ],
+        "dropouts": [
+          {
+            "ticker": "TKO",
+            "name": "TKO Group Holdings",
+            "sector": "Communication Services",
+            "rank": 1,
+            "metric_value": 87.603927
+          }
+        ],
+        "persistence": [
+          {
+            "ticker": "AES",
+            "name": "AES Corporation",
+            "sector": "Utilities",
+            "days_in_top_5": 10,
+            "days_in_top_10": 10
+          },
+          {
+            "ticker": "FFIV",
+            "name": "F5, Inc.",
+            "sector": "Information Technology",
+            "days_in_top_5": 6,
+            "days_in_top_10": 10
+          },
+          {
+            "ticker": "CSCO",
+            "name": "Cisco",
+            "sector": "Information Technology",
+            "days_in_top_5": 5,
+            "days_in_top_10": 8
+          },
+          {
+            "ticker": "TKO",
+            "name": "TKO Group Holdings",
+            "sector": "Communication Services",
+            "days_in_top_5": 5,
+            "days_in_top_10": 6
+          },
+          {
+            "ticker": "PCG",
+            "name": "PG&E Corporation",
+            "sector": "Utilities",
+            "days_in_top_5": 5,
+            "days_in_top_10": 6
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 49,
+            "previous_rank": 214,
+            "rank_change": 165,
+            "metric_value": 60.309829
+          },
+          {
+            "ticker": "XYL",
+            "name": "Xylem Inc.",
+            "sector": "Industrials",
+            "rank": 155,
+            "previous_rank": 316,
+            "rank_change": 161,
+            "metric_value": 46.818924
+          },
+          {
+            "ticker": "VRTX",
+            "name": "Vertex Pharmaceuticals",
+            "sector": "Health Care",
+            "rank": 151,
+            "previous_rank": 296,
+            "rank_change": 145,
+            "metric_value": 47.42719
+          },
+          {
+            "ticker": "NVDA",
+            "name": "Nvidia",
+            "sector": "Information Technology",
+            "rank": 220,
+            "previous_rank": 343,
+            "rank_change": 123,
+            "metric_value": 41.169114
+          },
+          {
+            "ticker": "PODD",
+            "name": "Insulet Corporation",
+            "sector": "Health Care",
+            "rank": 66,
+            "previous_rank": 187,
+            "rank_change": 121,
+            "metric_value": 57.301127
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "IP",
+            "name": "International Paper",
+            "sector": "Materials",
+            "rank": 363,
+            "previous_rank": 233,
+            "rank_change": -130,
+            "metric_value": 27.906977
+          },
+          {
+            "ticker": "GRMN",
+            "name": "Garmin",
+            "sector": "Consumer Discretionary",
+            "rank": 321,
+            "previous_rank": 197,
+            "rank_change": -124,
+            "metric_value": 31.42855
+          },
+          {
+            "ticker": "SW",
+            "name": "Smurfit Westrock",
+            "sector": "Materials",
+            "rank": 381,
+            "previous_rank": 265,
+            "rank_change": -116,
+            "metric_value": 25.940749
+          },
+          {
+            "ticker": "PKG",
+            "name": "Packaging Corporation of America",
+            "sector": "Materials",
+            "rank": 425,
+            "previous_rank": 317,
+            "rank_change": -108,
+            "metric_value": 21.586182
+          },
+          {
+            "ticker": "MOS",
+            "name": "Mosaic Company (The)",
+            "sector": "Materials",
+            "rank": 175,
+            "previous_rank": 69,
+            "rank_change": -106,
+            "metric_value": 45.248856
+          }
+        ],
+        "has_previous": true
+      },
+      "% Above 50DMA": {
+        "current": [
+          {
+            "ticker": "CHTR",
+            "name": "Charter Communications",
+            "sector": "Communication Services",
+            "rank": 1,
+            "previous_rank": 1,
+            "rank_change": 0,
+            "metric_value": 30.347845
+          },
+          {
+            "ticker": "APP",
+            "name": "AppLovin",
+            "sector": "Information Technology",
+            "rank": 2,
+            "previous_rank": 2,
+            "rank_change": 0,
+            "metric_value": 29.055786
+          },
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks",
+            "sector": "Information Technology",
+            "rank": 3,
+            "previous_rank": 3,
+            "rank_change": 0,
+            "metric_value": 22.56463
+          },
+          {
+            "ticker": "MPWR",
+            "name": "Monolithic Power Systems",
+            "sector": "Information Technology",
+            "rank": 4,
+            "previous_rank": 25,
+            "rank_change": 21,
+            "metric_value": 18.840725
+          },
+          {
+            "ticker": "AKAM",
+            "name": "Akamai Technologies",
+            "sector": "Information Technology",
+            "rank": 5,
+            "previous_rank": 4,
+            "rank_change": -1,
+            "metric_value": 18.40215
+          }
+        ],
+        "new_entrants": [
+          {
+            "ticker": "MPWR",
+            "name": "Monolithic Power Systems",
+            "sector": "Information Technology",
+            "rank": 4,
+            "metric_value": 18.840725
+          }
+        ],
+        "dropouts": [
+          {
+            "ticker": "TKO",
+            "name": "TKO Group Holdings",
+            "sector": "Communication Services",
+            "rank": 5,
+            "metric_value": 16.157359
+          }
+        ],
+        "persistence": [
+          {
+            "ticker": "APP",
+            "name": "AppLovin",
+            "sector": "Information Technology",
+            "days_in_top_5": 19,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "CHTR",
+            "name": "Charter Communications",
+            "sector": "Communication Services",
+            "days_in_top_5": 16,
+            "days_in_top_10": 17
+          },
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks",
+            "sector": "Information Technology",
+            "days_in_top_5": 10,
+            "days_in_top_10": 11
+          },
+          {
+            "ticker": "EPAM",
+            "name": "EPAM Systems",
+            "sector": "Information Technology",
+            "days_in_top_5": 9,
+            "days_in_top_10": 12
+          },
+          {
+            "ticker": "IDXX",
+            "name": "Idexx Laboratories",
+            "sector": "Health Care",
+            "days_in_top_5": 8,
+            "days_in_top_10": 11
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "AMD",
+            "name": "Advanced Micro Devices",
+            "sector": "Information Technology",
+            "rank": 94,
+            "previous_rank": 377,
+            "rank_change": 283,
+            "metric_value": 2.215082
+          },
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 27,
+            "previous_rank": 290,
+            "rank_change": 263,
+            "metric_value": 8.154325
+          },
+          {
+            "ticker": "ON",
+            "name": "ON Semiconductor",
+            "sector": "Information Technology",
+            "rank": 104,
+            "previous_rank": 350,
+            "rank_change": 246,
+            "metric_value": 1.709817
+          },
+          {
+            "ticker": "STX",
+            "name": "Seagate Technology",
+            "sector": "Information Technology",
+            "rank": 32,
+            "previous_rank": 239,
+            "rank_change": 207,
+            "metric_value": 7.893148
+          },
+          {
+            "ticker": "ORCL",
+            "name": "Oracle Corporation",
+            "sector": "Information Technology",
+            "rank": 127,
+            "previous_rank": 318,
+            "rank_change": 191,
+            "metric_value": 1.129525
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "GDDY",
+            "name": "GoDaddy",
+            "sector": "Information Technology",
+            "rank": 381,
+            "previous_rank": 272,
+            "rank_change": -109,
+            "metric_value": -7.206234
+          },
+          {
+            "ticker": "NDSN",
+            "name": "Nordson Corporation",
+            "sector": "Industrials",
+            "rank": 234,
+            "previous_rank": 125,
+            "rank_change": -109,
+            "metric_value": -1.94998
+          },
+          {
+            "ticker": "FDS",
+            "name": "FactSet",
+            "sector": "Financials",
+            "rank": 379,
+            "previous_rank": 277,
+            "rank_change": -102,
+            "metric_value": -7.059758
+          },
+          {
+            "ticker": "RL",
+            "name": "Ralph Lauren Corporation",
+            "sector": "Consumer Discretionary",
+            "rank": 270,
+            "previous_rank": 172,
+            "rank_change": -98,
+            "metric_value": -3.081125
+          },
+          {
+            "ticker": "STZ",
+            "name": "Constellation Brands",
+            "sector": "Consumer Staples",
+            "rank": 239,
+            "previous_rank": 142,
+            "rank_change": -97,
+            "metric_value": -2.067019
+          }
+        ],
+        "has_previous": true
+      },
+      "% Above 200DMA": {
+        "current": [
+          {
+            "ticker": "MRNA",
+            "name": "Moderna",
+            "sector": "Health Care",
+            "rank": 1,
+            "previous_rank": 1,
+            "rank_change": 0,
+            "metric_value": 106.014072
+          },
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks",
+            "sector": "Information Technology",
+            "rank": 2,
+            "previous_rank": 2,
+            "rank_change": 0,
+            "metric_value": 52.53934
+          },
+          {
+            "ticker": "CRL",
+            "name": "Charles River Laboratories",
+            "sector": "Health Care",
+            "rank": 3,
+            "previous_rank": 4,
+            "rank_change": 1,
+            "metric_value": 38.590442
+          },
+          {
+            "ticker": "BIIB",
+            "name": "Biogen",
+            "sector": "Health Care",
+            "rank": 4,
+            "previous_rank": 3,
+            "rank_change": -1,
+            "metric_value": 37.795783
+          },
+          {
+            "ticker": "REGN",
+            "name": "Regeneron Pharmaceuticals",
+            "sector": "Health Care",
+            "rank": 5,
+            "previous_rank": 5,
+            "rank_change": 0,
+            "metric_value": 32.61251
+          }
+        ],
+        "new_entrants": [],
+        "dropouts": [],
+        "persistence": [
+          {
+            "ticker": "MRNA",
+            "name": "Moderna",
+            "sector": "Health Care",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "CRL",
+            "name": "Charles River Laboratories",
+            "sector": "Health Care",
+            "days_in_top_5": 18,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "PAYC",
+            "name": "Paycom",
+            "sector": "Industrials",
+            "days_in_top_5": 15,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks",
+            "sector": "Information Technology",
+            "days_in_top_5": 14,
+            "days_in_top_10": 15
+          },
+          {
+            "ticker": "BIIB",
+            "name": "Biogen",
+            "sector": "Health Care",
+            "days_in_top_5": 9,
+            "days_in_top_10": 12
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 76,
+            "previous_rank": 237,
+            "rank_change": 161,
+            "metric_value": 11.485215
+          },
+          {
+            "ticker": "AMD",
+            "name": "Advanced Micro Devices",
+            "sector": "Information Technology",
+            "rank": 70,
+            "previous_rank": 186,
+            "rank_change": 116,
+            "metric_value": 12.511557
+          },
+          {
+            "ticker": "MPWR",
+            "name": "Monolithic Power Systems",
+            "sector": "Information Technology",
+            "rank": 59,
+            "previous_rank": 163,
+            "rank_change": 104,
+            "metric_value": 14.422478
+          },
+          {
+            "ticker": "PWR",
+            "name": "Quanta Services",
+            "sector": "Industrials",
+            "rank": 201,
+            "previous_rank": 292,
+            "rank_change": 91,
+            "metric_value": 1.680517
+          },
+          {
+            "ticker": "NXPI",
+            "name": "NXP Semiconductors",
+            "sector": "Information Technology",
+            "rank": 107,
+            "previous_rank": 194,
+            "rank_change": 87,
+            "metric_value": 8.81612
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "IT",
+            "name": "Gartner",
+            "sector": "Information Technology",
+            "rank": 240,
+            "previous_rank": 182,
+            "rank_change": -58,
+            "metric_value": -0.476328
+          },
+          {
+            "ticker": "RL",
+            "name": "Ralph Lauren Corporation",
+            "sector": "Consumer Discretionary",
+            "rank": 213,
+            "previous_rank": 159,
+            "rank_change": -54,
+            "metric_value": 1.176243
+          },
+          {
+            "ticker": "GDDY",
+            "name": "GoDaddy",
+            "sector": "Information Technology",
+            "rank": 154,
+            "previous_rank": 100,
+            "rank_change": -54,
+            "metric_value": 5.498902
+          },
+          {
+            "ticker": "STZ",
+            "name": "Constellation Brands",
+            "sector": "Consumer Staples",
+            "rank": 274,
+            "previous_rank": 223,
+            "rank_change": -51,
+            "metric_value": -2.446099
+          },
+          {
+            "ticker": "BF-B",
+            "name": "Brown\u2013Forman",
+            "sector": "Consumer Staples",
+            "rank": 234,
+            "previous_rank": 183,
+            "rank_change": -51,
+            "metric_value": -0.288956
+          }
+        ],
+        "has_previous": true
+      },
+      "Return Skewness": {
+        "current": [
+          {
+            "ticker": "MRNA",
+            "name": "Moderna",
+            "sector": "Health Care",
+            "rank": 1,
+            "previous_rank": 1,
+            "rank_change": 0,
+            "metric_value": 11.742832
+          },
+          {
+            "ticker": "PTC",
+            "name": "PTC Inc.",
+            "sector": "Information Technology",
+            "rank": 2,
+            "previous_rank": 2,
+            "rank_change": 0,
+            "metric_value": 5.18984
+          },
+          {
+            "ticker": "DOC",
+            "name": "Healthpeak Properties",
+            "sector": "Real Estate",
+            "rank": 3,
+            "previous_rank": 3,
+            "rank_change": 0,
+            "metric_value": 3.583992
+          },
+          {
+            "ticker": "IDXX",
+            "name": "Idexx Laboratories",
+            "sector": "Health Care",
+            "rank": 4,
+            "previous_rank": 4,
+            "rank_change": 0,
+            "metric_value": 3.232071
+          },
+          {
+            "ticker": "NVDA",
+            "name": "Nvidia",
+            "sector": "Information Technology",
+            "rank": 5,
+            "previous_rank": 5,
+            "rank_change": 0,
+            "metric_value": 2.835387
+          }
+        ],
+        "new_entrants": [],
+        "dropouts": [],
+        "persistence": [
+          {
+            "ticker": "MRNA",
+            "name": "Moderna",
+            "sector": "Health Care",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "PTC",
+            "name": "PTC Inc.",
+            "sector": "Information Technology",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "DOC",
+            "name": "Healthpeak Properties",
+            "sector": "Real Estate",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "IDXX",
+            "name": "Idexx Laboratories",
+            "sector": "Health Care",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "NVDA",
+            "name": "Nvidia",
+            "sector": "Information Technology",
+            "days_in_top_5": 18,
+            "days_in_top_10": 18
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 263,
+            "previous_rank": 381,
+            "rank_change": 118,
+            "metric_value": -0.01457
+          },
+          {
+            "ticker": "FDS",
+            "name": "FactSet",
+            "sector": "Financials",
+            "rank": 218,
+            "previous_rank": 242,
+            "rank_change": 24,
+            "metric_value": 0.109049
+          },
+          {
+            "ticker": "MPWR",
+            "name": "Monolithic Power Systems",
+            "sector": "Information Technology",
+            "rank": 162,
+            "previous_rank": 180,
+            "rank_change": 18,
+            "metric_value": 0.290123
+          },
+          {
+            "ticker": "APO",
+            "name": "Apollo Global Management",
+            "sector": "Financials",
+            "rank": 233,
+            "previous_rank": 251,
+            "rank_change": 18,
+            "metric_value": 0.083189
+          },
+          {
+            "ticker": "GOOG",
+            "name": "Alphabet Inc. (Class C)",
+            "sector": "Communication Services",
+            "rank": 277,
+            "previous_rank": 291,
+            "rank_change": 14,
+            "metric_value": -0.060868
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "SBUX",
+            "name": "Starbucks",
+            "sector": "Consumer Discretionary",
+            "rank": 116,
+            "previous_rank": 106,
+            "rank_change": -10,
+            "metric_value": 0.490708
+          },
+          {
+            "ticker": "BKR",
+            "name": "Baker Hughes",
+            "sector": "Energy",
+            "rank": 334,
+            "previous_rank": 326,
+            "rank_change": -8,
+            "metric_value": -0.199181
+          },
+          {
+            "ticker": "APA",
+            "name": "APA Corporation",
+            "sector": "Energy",
+            "rank": 374,
+            "previous_rank": 366,
+            "rank_change": -8,
+            "metric_value": -0.341424
+          },
+          {
+            "ticker": "PM",
+            "name": "Philip Morris International",
+            "sector": "Consumer Staples",
+            "rank": 232,
+            "previous_rank": 225,
+            "rank_change": -7,
+            "metric_value": 0.085991
+          },
+          {
+            "ticker": "FI",
+            "name": "Fiserv",
+            "sector": "Financials",
+            "rank": 230,
+            "previous_rank": 223,
+            "rank_change": -7,
+            "metric_value": 0.089233
+          }
+        ],
+        "has_previous": true
+      },
+      "Return Kurtosis (Fisher)": {
+        "current": [
+          {
+            "ticker": "PNW",
+            "name": "Pinnacle West Capital",
+            "sector": "Utilities",
+            "rank": 1,
+            "previous_rank": 1,
+            "rank_change": 0,
+            "metric_value": -0.287832
+          },
+          {
+            "ticker": "CI",
+            "name": "Cigna",
+            "sector": "Health Care",
+            "rank": 2,
+            "previous_rank": 2,
+            "rank_change": 0,
+            "metric_value": -0.233101
+          },
+          {
+            "ticker": "ED",
+            "name": "Consolidated Edison",
+            "sector": "Utilities",
+            "rank": 3,
+            "previous_rank": 3,
+            "rank_change": 0,
+            "metric_value": -0.131244
+          },
+          {
+            "ticker": "EVRG",
+            "name": "Evergy",
+            "sector": "Utilities",
+            "rank": 4,
+            "previous_rank": 6,
+            "rank_change": 2,
+            "metric_value": -0.045607
+          },
+          {
+            "ticker": "DRI",
+            "name": "Darden Restaurants",
+            "sector": "Consumer Discretionary",
+            "rank": 5,
+            "previous_rank": 5,
+            "rank_change": 0,
+            "metric_value": -0.035962
+          }
+        ],
+        "new_entrants": [
+          {
+            "ticker": "EVRG",
+            "name": "Evergy",
+            "sector": "Utilities",
+            "rank": 4,
+            "metric_value": -0.045607
+          }
+        ],
+        "dropouts": [
+          {
+            "ticker": "PSA",
+            "name": "Public Storage",
+            "sector": "Real Estate",
+            "rank": 4,
+            "metric_value": -0.049965
+          }
+        ],
+        "persistence": [
+          {
+            "ticker": "PNW",
+            "name": "Pinnacle West Capital",
+            "sector": "Utilities",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "CI",
+            "name": "Cigna",
+            "sector": "Health Care",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "ED",
+            "name": "Consolidated Edison",
+            "sector": "Utilities",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "DRI",
+            "name": "Darden Restaurants",
+            "sector": "Consumer Discretionary",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "PSA",
+            "name": "Public Storage",
+            "sector": "Real Estate",
+            "days_in_top_5": 13,
+            "days_in_top_10": 20
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "AVGO",
+            "name": "Broadcom",
+            "sector": "Information Technology",
+            "rank": 214,
+            "previous_rank": 224,
+            "rank_change": 10,
+            "metric_value": 1.893784
+          },
+          {
+            "ticker": "ORCL",
+            "name": "Oracle Corporation",
+            "sector": "Information Technology",
+            "rank": 85,
+            "previous_rank": 95,
+            "rank_change": 10,
+            "metric_value": 0.75837
+          },
+          {
+            "ticker": "ETN",
+            "name": "Eaton Corporation",
+            "sector": "Industrials",
+            "rank": 69,
+            "previous_rank": 78,
+            "rank_change": 9,
+            "metric_value": 0.686959
+          },
+          {
+            "ticker": "STT",
+            "name": "State Street Corporation",
+            "sector": "Financials",
+            "rank": 72,
+            "previous_rank": 81,
+            "rank_change": 9,
+            "metric_value": 0.696241
+          },
+          {
+            "ticker": "COIN",
+            "name": "Coinbase",
+            "sector": "Financials",
+            "rank": 93,
+            "previous_rank": 102,
+            "rank_change": 9,
+            "metric_value": 0.796193
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 348,
+            "previous_rank": 328,
+            "rank_change": -20,
+            "metric_value": 4.818787
+          },
+          {
+            "ticker": "FANG",
+            "name": "Diamondback Energy",
+            "sector": "Energy",
+            "rank": 88,
+            "previous_rank": 75,
+            "rank_change": -13,
+            "metric_value": 0.76772
+          },
+          {
+            "ticker": "DVN",
+            "name": "Devon Energy",
+            "sector": "Energy",
+            "rank": 131,
+            "previous_rank": 119,
+            "rank_change": -12,
+            "metric_value": 1.043653
+          },
+          {
+            "ticker": "ADSK",
+            "name": "Autodesk",
+            "sector": "Information Technology",
+            "rank": 71,
+            "previous_rank": 59,
+            "rank_change": -12,
+            "metric_value": 0.688835
+          },
+          {
+            "ticker": "EG",
+            "name": "Everest Group",
+            "sector": "Financials",
+            "rank": 70,
+            "previous_rank": 60,
+            "rank_change": -10,
+            "metric_value": 0.687632
+          }
+        ],
+        "has_previous": true
+      },
+      "Bollinger Bandwidth (20)": {
+        "current": [
+          {
+            "ticker": "PTC",
+            "name": "PTC Inc.",
+            "sector": "Information Technology",
+            "rank": 1,
+            "previous_rank": 1,
+            "rank_change": 0,
+            "metric_value": 0.009219
+          },
+          {
+            "ticker": "CPT",
+            "name": "Camden Property Trust",
+            "sector": "Real Estate",
+            "rank": 2,
+            "previous_rank": 2,
+            "rank_change": 0,
+            "metric_value": 0.043757
+          },
+          {
+            "ticker": "TSN",
+            "name": "Tyson Foods",
+            "sector": "Consumer Staples",
+            "rank": 3,
+            "previous_rank": 3,
+            "rank_change": 0,
+            "metric_value": 0.046862
+          },
+          {
+            "ticker": "ESS",
+            "name": "Essex Property Trust",
+            "sector": "Real Estate",
+            "rank": 4,
+            "previous_rank": 6,
+            "rank_change": 2,
+            "metric_value": 0.051832
+          },
+          {
+            "ticker": "CHD",
+            "name": "Church & Dwight",
+            "sector": "Consumer Staples",
+            "rank": 5,
+            "previous_rank": 4,
+            "rank_change": -1,
+            "metric_value": 0.052103
+          }
+        ],
+        "new_entrants": [
+          {
+            "ticker": "ESS",
+            "name": "Essex Property Trust",
+            "sector": "Real Estate",
+            "rank": 4,
+            "metric_value": 0.051832
+          }
+        ],
+        "dropouts": [
+          {
+            "ticker": "VTR",
+            "name": "Ventas",
+            "sector": "Real Estate",
+            "rank": 5,
+            "metric_value": 0.050347
+          }
+        ],
+        "persistence": [
+          {
+            "ticker": "PTC",
+            "name": "PTC Inc.",
+            "sector": "Information Technology",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "AES",
+            "name": "AES Corporation",
+            "sector": "Utilities",
+            "days_in_top_5": 10,
+            "days_in_top_10": 10
+          },
+          {
+            "ticker": "WEC",
+            "name": "WEC Energy Group",
+            "sector": "Utilities",
+            "days_in_top_5": 9,
+            "days_in_top_10": 13
+          },
+          {
+            "ticker": "TECH",
+            "name": "Bio-Techne",
+            "sector": "Health Care",
+            "days_in_top_5": 9,
+            "days_in_top_10": 9
+          },
+          {
+            "ticker": "EXC",
+            "name": "Exelon",
+            "sector": "Utilities",
+            "days_in_top_5": 6,
+            "days_in_top_10": 12
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "INTU",
+            "name": "Intuit",
+            "sector": "Information Technology",
+            "rank": 237,
+            "previous_rank": 365,
+            "rank_change": 128,
+            "metric_value": 0.126227
+          },
+          {
+            "ticker": "GS",
+            "name": "Goldman Sachs",
+            "sector": "Financials",
+            "rank": 176,
+            "previous_rank": 267,
+            "rank_change": 91,
+            "metric_value": 0.112449
+          },
+          {
+            "ticker": "MS",
+            "name": "Morgan Stanley",
+            "sector": "Financials",
+            "rank": 210,
+            "previous_rank": 292,
+            "rank_change": 82,
+            "metric_value": 0.12128
+          },
+          {
+            "ticker": "WST",
+            "name": "West Pharmaceutical Services",
+            "sector": "Health Care",
+            "rank": 232,
+            "previous_rank": 305,
+            "rank_change": 73,
+            "metric_value": 0.12591
+          },
+          {
+            "ticker": "TPL",
+            "name": "Texas Pacific Land Corporation",
+            "sector": "Energy",
+            "rank": 213,
+            "previous_rank": 282,
+            "rank_change": 69,
+            "metric_value": 0.122187
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 287,
+            "previous_rank": 124,
+            "rank_change": -163,
+            "metric_value": 0.139966
+          },
+          {
+            "ticker": "NTAP",
+            "name": "NetApp",
+            "sector": "Information Technology",
+            "rank": 355,
+            "previous_rank": 287,
+            "rank_change": -68,
+            "metric_value": 0.171782
+          },
+          {
+            "ticker": "PFE",
+            "name": "Pfizer",
+            "sector": "Health Care",
+            "rank": 275,
+            "previous_rank": 208,
+            "rank_change": -67,
+            "metric_value": 0.135042
+          },
+          {
+            "ticker": "EFX",
+            "name": "Equifax",
+            "sector": "Industrials",
+            "rank": 257,
+            "previous_rank": 200,
+            "rank_change": -57,
+            "metric_value": 0.13005
+          },
+          {
+            "ticker": "CDNS",
+            "name": "Cadence Design Systems",
+            "sector": "Information Technology",
+            "rank": 200,
+            "previous_rank": 144,
+            "rank_change": -56,
+            "metric_value": 0.117239
+          }
+        ],
+        "has_previous": true
+      },
+      "Dip_Buy_Score": {
+        "current": [
+          {
+            "ticker": "MPC",
+            "name": "Marathon Petroleum",
+            "sector": "Energy",
+            "rank": 1,
+            "previous_rank": 2,
+            "rank_change": 1,
+            "metric_value": 95.41
+          },
+          {
+            "ticker": "PSX",
+            "name": "Phillips 66",
+            "sector": "Energy",
+            "rank": 2,
+            "previous_rank": 1,
+            "rank_change": -1,
+            "metric_value": 93.85
+          },
+          {
+            "ticker": "CNC",
+            "name": "Centene Corporation",
+            "sector": "Health Care",
+            "rank": 3,
+            "previous_rank": 8,
+            "rank_change": 5,
+            "metric_value": 88.82
+          },
+          {
+            "ticker": "PAYC",
+            "name": "Paycom",
+            "sector": "Industrials",
+            "rank": 4,
+            "previous_rank": 4,
+            "rank_change": 0,
+            "metric_value": 88.8
+          },
+          {
+            "ticker": "TGT",
+            "name": "Target Corporation",
+            "sector": "Consumer Staples",
+            "rank": 5,
+            "previous_rank": 6,
+            "rank_change": 1,
+            "metric_value": 87.68
+          }
+        ],
+        "new_entrants": [
+          {
+            "ticker": "CNC",
+            "name": "Centene Corporation",
+            "sector": "Health Care",
+            "rank": 3,
+            "metric_value": 88.82
+          },
+          {
+            "ticker": "TGT",
+            "name": "Target Corporation",
+            "sector": "Consumer Staples",
+            "rank": 5,
+            "metric_value": 87.68
+          }
+        ],
+        "dropouts": [
+          {
+            "ticker": "MRNA",
+            "name": "Moderna",
+            "sector": "Health Care",
+            "rank": 3,
+            "metric_value": 90.48
+          },
+          {
+            "ticker": "SWK",
+            "name": "Stanley Black & Decker",
+            "sector": "Industrials",
+            "rank": 5,
+            "metric_value": 88.29
+          }
+        ],
+        "persistence": [
+          {
+            "ticker": "MPC",
+            "name": "Marathon Petroleum",
+            "sector": "Energy",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "PSX",
+            "name": "Phillips 66",
+            "sector": "Energy",
+            "days_in_top_5": 19,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "VLO",
+            "name": "Valero Energy",
+            "sector": "Energy",
+            "days_in_top_5": 16,
+            "days_in_top_10": 18
+          },
+          {
+            "ticker": "MRNA",
+            "name": "Moderna",
+            "sector": "Health Care",
+            "days_in_top_5": 10,
+            "days_in_top_10": 10
+          },
+          {
+            "ticker": "CNC",
+            "name": "Centene Corporation",
+            "sector": "Health Care",
+            "days_in_top_5": 9,
+            "days_in_top_10": 16
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "DDOG",
+            "name": "Datadog",
+            "sector": "Information Technology",
+            "rank": 143,
+            "previous_rank": 352,
+            "rank_change": 209,
+            "metric_value": 64.27
+          },
+          {
+            "ticker": "DELL",
+            "name": "Dell Technologies",
+            "sector": "Information Technology",
+            "rank": 119,
+            "previous_rank": 316,
+            "rank_change": 197,
+            "metric_value": 67.9
+          },
+          {
+            "ticker": "ADI",
+            "name": "Analog Devices",
+            "sector": "Information Technology",
+            "rank": 128,
+            "previous_rank": 309,
+            "rank_change": 181,
+            "metric_value": 66.62
+          },
+          {
+            "ticker": "JPM",
+            "name": "JPMorgan Chase",
+            "sector": "Financials",
+            "rank": 243,
+            "previous_rank": 416,
+            "rank_change": 173,
+            "metric_value": 51.98
+          },
+          {
+            "ticker": "NTRS",
+            "name": "Northern Trust",
+            "sector": "Financials",
+            "rank": 145,
+            "previous_rank": 305,
+            "rank_change": 160,
+            "metric_value": 64.11
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "STLD",
+            "name": "Steel Dynamics",
+            "sector": "Materials",
+            "rank": 309,
+            "previous_rank": 94,
+            "rank_change": -215,
+            "metric_value": 42.74
+          },
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 153,
+            "previous_rank": 74,
+            "rank_change": -79,
+            "metric_value": 62.53
+          },
+          {
+            "ticker": "ADSK",
+            "name": "Autodesk",
+            "sector": "Information Technology",
+            "rank": 380,
+            "previous_rank": 308,
+            "rank_change": -72,
+            "metric_value": 34.14
+          },
+          {
+            "ticker": "PLD",
+            "name": "Prologis",
+            "sector": "Real Estate",
+            "rank": 346,
+            "previous_rank": 276,
+            "rank_change": -70,
+            "metric_value": 37.32
+          },
+          {
+            "ticker": "PKG",
+            "name": "Packaging Corporation of America",
+            "sector": "Materials",
+            "rank": 160,
+            "previous_rank": 90,
+            "rank_change": -70,
+            "metric_value": 61.78
+          }
+        ],
+        "has_previous": true
+      },
+      "Bear_Breakdown_Score": {
+        "current": [
+          {
+            "ticker": "COIN",
+            "name": "Coinbase",
+            "sector": "Financials",
+            "rank": 1,
+            "previous_rank": 1,
+            "rank_change": 0,
+            "metric_value": 99.08
+          },
+          {
+            "ticker": "NVDA",
+            "name": "Nvidia",
+            "sector": "Information Technology",
+            "rank": 2,
+            "previous_rank": 5,
+            "rank_change": 3,
+            "metric_value": 95.61
+          },
+          {
+            "ticker": "FICO",
+            "name": "Fair Isaac",
+            "sector": "Information Technology",
+            "rank": 3,
+            "previous_rank": 44,
+            "rank_change": 41,
+            "metric_value": 92.59
+          },
+          {
+            "ticker": "CTVA",
+            "name": "Corteva",
+            "sector": "Materials",
+            "rank": 4,
+            "previous_rank": 2,
+            "rank_change": -2,
+            "metric_value": 92.54
+          },
+          {
+            "ticker": "FIS",
+            "name": "Fidelity National Information Services",
+            "sector": "Financials",
+            "rank": 5,
+            "previous_rank": 7,
+            "rank_change": 2,
+            "metric_value": 92.53
+          }
+        ],
+        "new_entrants": [
+          {
+            "ticker": "FICO",
+            "name": "Fair Isaac",
+            "sector": "Information Technology",
+            "rank": 3,
+            "metric_value": 92.59
+          },
+          {
+            "ticker": "FIS",
+            "name": "Fidelity National Information Services",
+            "sector": "Financials",
+            "rank": 5,
+            "metric_value": 92.53
+          }
+        ],
+        "dropouts": [
+          {
+            "ticker": "LRCX",
+            "name": "Lam Research",
+            "sector": "Information Technology",
+            "rank": 3,
+            "metric_value": 96.13
+          },
+          {
+            "ticker": "AMAT",
+            "name": "Applied Materials",
+            "sector": "Information Technology",
+            "rank": 4,
+            "metric_value": 95.79
+          }
+        ],
+        "persistence": [
+          {
+            "ticker": "FIS",
+            "name": "Fidelity National Information Services",
+            "sector": "Financials",
+            "days_in_top_5": 14,
+            "days_in_top_10": 19
+          },
+          {
+            "ticker": "COIN",
+            "name": "Coinbase",
+            "sector": "Financials",
+            "days_in_top_5": 11,
+            "days_in_top_10": 17
+          },
+          {
+            "ticker": "ORCL",
+            "name": "Oracle Corporation",
+            "sector": "Information Technology",
+            "days_in_top_5": 11,
+            "days_in_top_10": 15
+          },
+          {
+            "ticker": "LRCX",
+            "name": "Lam Research",
+            "sector": "Information Technology",
+            "days_in_top_5": 9,
+            "days_in_top_10": 17
+          },
+          {
+            "ticker": "ALB",
+            "name": "Albemarle Corporation",
+            "sector": "Materials",
+            "days_in_top_5": 8,
+            "days_in_top_10": 15
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "CMG",
+            "name": "Chipotle Mexican Grill",
+            "sector": "Consumer Discretionary",
+            "rank": 230,
+            "previous_rank": 345,
+            "rank_change": 115,
+            "metric_value": 51.71
+          },
+          {
+            "ticker": "FDS",
+            "name": "FactSet",
+            "sector": "Financials",
+            "rank": 249,
+            "previous_rank": 343,
+            "rank_change": 94,
+            "metric_value": 49.9
+          },
+          {
+            "ticker": "NDSN",
+            "name": "Nordson Corporation",
+            "sector": "Industrials",
+            "rank": 313,
+            "previous_rank": 405,
+            "rank_change": 92,
+            "metric_value": 43.4
+          },
+          {
+            "ticker": "TJX",
+            "name": "TJX Companies",
+            "sector": "Consumer Discretionary",
+            "rank": 235,
+            "previous_rank": 322,
+            "rank_change": 87,
+            "metric_value": 51.63
+          },
+          {
+            "ticker": "COO",
+            "name": "Cooper Companies (The)",
+            "sector": "Health Care",
+            "rank": 137,
+            "previous_rank": 222,
+            "rank_change": 85,
+            "metric_value": 66.06
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 421,
+            "previous_rank": 186,
+            "rank_change": -235,
+            "metric_value": 25.77
+          },
+          {
+            "ticker": "AMD",
+            "name": "Advanced Micro Devices",
+            "sector": "Information Technology",
+            "rank": 292,
+            "previous_rank": 135,
+            "rank_change": -157,
+            "metric_value": 46.09
+          },
+          {
+            "ticker": "TXN",
+            "name": "Texas Instruments",
+            "sector": "Information Technology",
+            "rank": 373,
+            "previous_rank": 217,
+            "rank_change": -156,
+            "metric_value": 34.77
+          },
+          {
+            "ticker": "CEG",
+            "name": "Constellation Energy",
+            "sector": "Utilities",
+            "rank": 326,
+            "previous_rank": 171,
+            "rank_change": -155,
+            "metric_value": 41.68
+          },
+          {
+            "ticker": "PWR",
+            "name": "Quanta Services",
+            "sector": "Industrials",
+            "rank": 369,
+            "previous_rank": 240,
+            "rank_change": -129,
+            "metric_value": 35.25
+          }
+        ],
+        "has_previous": true
+      },
+      "Momentum_Continuation_Score": {
+        "current": [
+          {
+            "ticker": "REGN",
+            "name": "Regeneron Pharmaceuticals",
+            "sector": "Health Care",
+            "rank": 1,
+            "previous_rank": 2,
+            "rank_change": 1,
+            "metric_value": 91.92
+          },
+          {
+            "ticker": "LH",
+            "name": "Labcorp",
+            "sector": "Health Care",
+            "rank": 2,
+            "previous_rank": 1,
+            "rank_change": -1,
+            "metric_value": 90.82
+          },
+          {
+            "ticker": "MSI",
+            "name": "Motorola Solutions",
+            "sector": "Information Technology",
+            "rank": 3,
+            "previous_rank": 5,
+            "rank_change": 2,
+            "metric_value": 90.8
+          },
+          {
+            "ticker": "DGX",
+            "name": "Quest Diagnostics",
+            "sector": "Health Care",
+            "rank": 4,
+            "previous_rank": 3,
+            "rank_change": -1,
+            "metric_value": 89.08
+          },
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks",
+            "sector": "Information Technology",
+            "rank": 5,
+            "previous_rank": 7,
+            "rank_change": 2,
+            "metric_value": 88.93
+          }
+        ],
+        "new_entrants": [
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks",
+            "sector": "Information Technology",
+            "rank": 5,
+            "metric_value": 88.93
+          }
+        ],
+        "dropouts": [
+          {
+            "ticker": "DIS",
+            "name": "Walt Disney Company (The)",
+            "sector": "Communication Services",
+            "rank": 4,
+            "metric_value": 90.01
+          }
+        ],
+        "persistence": [
+          {
+            "ticker": "DIS",
+            "name": "Walt Disney Company (The)",
+            "sector": "Communication Services",
+            "days_in_top_5": 12,
+            "days_in_top_10": 16
+          },
+          {
+            "ticker": "REGN",
+            "name": "Regeneron Pharmaceuticals",
+            "sector": "Health Care",
+            "days_in_top_5": 10,
+            "days_in_top_10": 14
+          },
+          {
+            "ticker": "MSI",
+            "name": "Motorola Solutions",
+            "sector": "Information Technology",
+            "days_in_top_5": 10,
+            "days_in_top_10": 12
+          },
+          {
+            "ticker": "LH",
+            "name": "Labcorp",
+            "sector": "Health Care",
+            "days_in_top_5": 9,
+            "days_in_top_10": 16
+          },
+          {
+            "ticker": "BIIB",
+            "name": "Biogen",
+            "sector": "Health Care",
+            "days_in_top_5": 7,
+            "days_in_top_10": 11
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 128,
+            "previous_rank": 310,
+            "rank_change": 182,
+            "metric_value": 65.18
+          },
+          {
+            "ticker": "TXN",
+            "name": "Texas Instruments",
+            "sector": "Information Technology",
+            "rank": 150,
+            "previous_rank": 316,
+            "rank_change": 166,
+            "metric_value": 61.51
+          },
+          {
+            "ticker": "ON",
+            "name": "ON Semiconductor",
+            "sector": "Information Technology",
+            "rank": 252,
+            "previous_rank": 403,
+            "rank_change": 151,
+            "metric_value": 50.51
+          },
+          {
+            "ticker": "CEG",
+            "name": "Constellation Energy",
+            "sector": "Utilities",
+            "rank": 194,
+            "previous_rank": 344,
+            "rank_change": 150,
+            "metric_value": 56.67
+          },
+          {
+            "ticker": "PODD",
+            "name": "Insulet Corporation",
+            "sector": "Health Care",
+            "rank": 187,
+            "previous_rank": 305,
+            "rank_change": 118,
+            "metric_value": 57.64
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "CMG",
+            "name": "Chipotle Mexican Grill",
+            "sector": "Consumer Discretionary",
+            "rank": 269,
+            "previous_rank": 127,
+            "rank_change": -142,
+            "metric_value": 48.79
+          },
+          {
+            "ticker": "FDS",
+            "name": "FactSet",
+            "sector": "Financials",
+            "rank": 286,
+            "previous_rank": 166,
+            "rank_change": -120,
+            "metric_value": 47.05
+          },
+          {
+            "ticker": "COO",
+            "name": "Cooper Companies (The)",
+            "sector": "Health Care",
+            "rank": 338,
+            "previous_rank": 234,
+            "rank_change": -104,
+            "metric_value": 39.33
+          },
+          {
+            "ticker": "NDSN",
+            "name": "Nordson Corporation",
+            "sector": "Industrials",
+            "rank": 217,
+            "previous_rank": 117,
+            "rank_change": -100,
+            "metric_value": 54.2
+          },
+          {
+            "ticker": "SJM",
+            "name": "J.M. Smucker Company (The)",
+            "sector": "Consumer Staples",
+            "rank": 298,
+            "previous_rank": 213,
+            "rank_change": -85,
+            "metric_value": 45.56
+          }
+        ],
+        "has_previous": true
+      },
+      "Distance_50DMA": {
+        "current": [
+          {
+            "ticker": "CHTR",
+            "name": "Charter Communications",
+            "sector": "Communication Services",
+            "rank": 1,
+            "previous_rank": 1,
+            "rank_change": 0,
+            "metric_value": 30.347845
+          },
+          {
+            "ticker": "APP",
+            "name": "AppLovin",
+            "sector": "Information Technology",
+            "rank": 2,
+            "previous_rank": 2,
+            "rank_change": 0,
+            "metric_value": 29.055786
+          },
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks",
+            "sector": "Information Technology",
+            "rank": 3,
+            "previous_rank": 3,
+            "rank_change": 0,
+            "metric_value": 22.56463
+          },
+          {
+            "ticker": "MPWR",
+            "name": "Monolithic Power Systems",
+            "sector": "Information Technology",
+            "rank": 4,
+            "previous_rank": 25,
+            "rank_change": 21,
+            "metric_value": 18.840725
+          },
+          {
+            "ticker": "AKAM",
+            "name": "Akamai Technologies",
+            "sector": "Information Technology",
+            "rank": 5,
+            "previous_rank": 4,
+            "rank_change": -1,
+            "metric_value": 18.40215
+          }
+        ],
+        "new_entrants": [
+          {
+            "ticker": "MPWR",
+            "name": "Monolithic Power Systems",
+            "sector": "Information Technology",
+            "rank": 4,
+            "metric_value": 18.840725
+          }
+        ],
+        "dropouts": [
+          {
+            "ticker": "TKO",
+            "name": "TKO Group Holdings",
+            "sector": "Communication Services",
+            "rank": 5,
+            "metric_value": 16.157359
+          }
+        ],
+        "persistence": [
+          {
+            "ticker": "APP",
+            "name": "AppLovin",
+            "sector": "Information Technology",
+            "days_in_top_5": 19,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "CHTR",
+            "name": "Charter Communications",
+            "sector": "Communication Services",
+            "days_in_top_5": 16,
+            "days_in_top_10": 17
+          },
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks",
+            "sector": "Information Technology",
+            "days_in_top_5": 10,
+            "days_in_top_10": 11
+          },
+          {
+            "ticker": "EPAM",
+            "name": "EPAM Systems",
+            "sector": "Information Technology",
+            "days_in_top_5": 9,
+            "days_in_top_10": 12
+          },
+          {
+            "ticker": "IDXX",
+            "name": "Idexx Laboratories",
+            "sector": "Health Care",
+            "days_in_top_5": 8,
+            "days_in_top_10": 11
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "AMD",
+            "name": "Advanced Micro Devices",
+            "sector": "Information Technology",
+            "rank": 94,
+            "previous_rank": 377,
+            "rank_change": 283,
+            "metric_value": 2.215082
+          },
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 27,
+            "previous_rank": 290,
+            "rank_change": 263,
+            "metric_value": 8.154325
+          },
+          {
+            "ticker": "ON",
+            "name": "ON Semiconductor",
+            "sector": "Information Technology",
+            "rank": 104,
+            "previous_rank": 350,
+            "rank_change": 246,
+            "metric_value": 1.709817
+          },
+          {
+            "ticker": "STX",
+            "name": "Seagate Technology",
+            "sector": "Information Technology",
+            "rank": 32,
+            "previous_rank": 239,
+            "rank_change": 207,
+            "metric_value": 7.893148
+          },
+          {
+            "ticker": "ORCL",
+            "name": "Oracle Corporation",
+            "sector": "Information Technology",
+            "rank": 127,
+            "previous_rank": 318,
+            "rank_change": 191,
+            "metric_value": 1.129525
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "GDDY",
+            "name": "GoDaddy",
+            "sector": "Information Technology",
+            "rank": 381,
+            "previous_rank": 272,
+            "rank_change": -109,
+            "metric_value": -7.206234
+          },
+          {
+            "ticker": "NDSN",
+            "name": "Nordson Corporation",
+            "sector": "Industrials",
+            "rank": 234,
+            "previous_rank": 125,
+            "rank_change": -109,
+            "metric_value": -1.94998
+          },
+          {
+            "ticker": "FDS",
+            "name": "FactSet",
+            "sector": "Financials",
+            "rank": 379,
+            "previous_rank": 277,
+            "rank_change": -102,
+            "metric_value": -7.059758
+          },
+          {
+            "ticker": "RL",
+            "name": "Ralph Lauren Corporation",
+            "sector": "Consumer Discretionary",
+            "rank": 270,
+            "previous_rank": 172,
+            "rank_change": -98,
+            "metric_value": -3.081125
+          },
+          {
+            "ticker": "STZ",
+            "name": "Constellation Brands",
+            "sector": "Consumer Staples",
+            "rank": 239,
+            "previous_rank": 142,
+            "rank_change": -97,
+            "metric_value": -2.067019
+          }
+        ],
+        "has_previous": true
+      },
+      "Distance_200DMA": {
+        "current": [
+          {
+            "ticker": "MRNA",
+            "name": "Moderna",
+            "sector": "Health Care",
+            "rank": 1,
+            "previous_rank": 1,
+            "rank_change": 0,
+            "metric_value": 106.014072
+          },
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks",
+            "sector": "Information Technology",
+            "rank": 2,
+            "previous_rank": 2,
+            "rank_change": 0,
+            "metric_value": 52.53934
+          },
+          {
+            "ticker": "CRL",
+            "name": "Charles River Laboratories",
+            "sector": "Health Care",
+            "rank": 3,
+            "previous_rank": 4,
+            "rank_change": 1,
+            "metric_value": 38.590442
+          },
+          {
+            "ticker": "BIIB",
+            "name": "Biogen",
+            "sector": "Health Care",
+            "rank": 4,
+            "previous_rank": 3,
+            "rank_change": -1,
+            "metric_value": 37.795783
+          },
+          {
+            "ticker": "REGN",
+            "name": "Regeneron Pharmaceuticals",
+            "sector": "Health Care",
+            "rank": 5,
+            "previous_rank": 5,
+            "rank_change": 0,
+            "metric_value": 32.61251
+          }
+        ],
+        "new_entrants": [],
+        "dropouts": [],
+        "persistence": [
+          {
+            "ticker": "MRNA",
+            "name": "Moderna",
+            "sector": "Health Care",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "CRL",
+            "name": "Charles River Laboratories",
+            "sector": "Health Care",
+            "days_in_top_5": 18,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "PAYC",
+            "name": "Paycom",
+            "sector": "Industrials",
+            "days_in_top_5": 15,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks",
+            "sector": "Information Technology",
+            "days_in_top_5": 14,
+            "days_in_top_10": 15
+          },
+          {
+            "ticker": "BIIB",
+            "name": "Biogen",
+            "sector": "Health Care",
+            "days_in_top_5": 9,
+            "days_in_top_10": 12
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 76,
+            "previous_rank": 237,
+            "rank_change": 161,
+            "metric_value": 11.485215
+          },
+          {
+            "ticker": "AMD",
+            "name": "Advanced Micro Devices",
+            "sector": "Information Technology",
+            "rank": 70,
+            "previous_rank": 186,
+            "rank_change": 116,
+            "metric_value": 12.511557
+          },
+          {
+            "ticker": "MPWR",
+            "name": "Monolithic Power Systems",
+            "sector": "Information Technology",
+            "rank": 59,
+            "previous_rank": 163,
+            "rank_change": 104,
+            "metric_value": 14.422478
+          },
+          {
+            "ticker": "PWR",
+            "name": "Quanta Services",
+            "sector": "Industrials",
+            "rank": 201,
+            "previous_rank": 292,
+            "rank_change": 91,
+            "metric_value": 1.680517
+          },
+          {
+            "ticker": "NXPI",
+            "name": "NXP Semiconductors",
+            "sector": "Information Technology",
+            "rank": 107,
+            "previous_rank": 194,
+            "rank_change": 87,
+            "metric_value": 8.81612
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "IT",
+            "name": "Gartner",
+            "sector": "Information Technology",
+            "rank": 240,
+            "previous_rank": 182,
+            "rank_change": -58,
+            "metric_value": -0.476328
+          },
+          {
+            "ticker": "RL",
+            "name": "Ralph Lauren Corporation",
+            "sector": "Consumer Discretionary",
+            "rank": 213,
+            "previous_rank": 159,
+            "rank_change": -54,
+            "metric_value": 1.176243
+          },
+          {
+            "ticker": "GDDY",
+            "name": "GoDaddy",
+            "sector": "Information Technology",
+            "rank": 154,
+            "previous_rank": 100,
+            "rank_change": -54,
+            "metric_value": 5.498902
+          },
+          {
+            "ticker": "STZ",
+            "name": "Constellation Brands",
+            "sector": "Consumer Staples",
+            "rank": 274,
+            "previous_rank": 223,
+            "rank_change": -51,
+            "metric_value": -2.446099
+          },
+          {
+            "ticker": "BF-B",
+            "name": "Brown\u2013Forman",
+            "sector": "Consumer Staples",
+            "rank": 234,
+            "previous_rank": 183,
+            "rank_change": -51,
+            "metric_value": -0.288956
+          }
+        ],
+        "has_previous": true
+      },
+      "Drawdown_3M_High": {
+        "current": [
+          {
+            "ticker": "AMT",
+            "name": "American Tower",
+            "sector": "Real Estate",
+            "rank": 1,
+            "previous_rank": 2,
+            "rank_change": 1,
+            "metric_value": 0.0
+          },
+          {
+            "ticker": "APP",
+            "name": "AppLovin",
+            "sector": "Information Technology",
+            "rank": 2,
+            "previous_rank": 3,
+            "rank_change": 1,
+            "metric_value": 0.0
+          },
+          {
+            "ticker": "MPWR",
+            "name": "Monolithic Power Systems",
+            "sector": "Information Technology",
+            "rank": 3,
+            "previous_rank": 121,
+            "rank_change": 118,
+            "metric_value": 0.0
+          },
+          {
+            "ticker": "HWM",
+            "name": "Howmet Aerospace",
+            "sector": "Industrials",
+            "rank": 4,
+            "previous_rank": 12,
+            "rank_change": 8,
+            "metric_value": 0.0
+          },
+          {
+            "ticker": "AVGO",
+            "name": "Broadcom",
+            "sector": "Information Technology",
+            "rank": 5,
+            "previous_rank": 53,
+            "rank_change": 48,
+            "metric_value": 0.0
+          }
+        ],
+        "new_entrants": [
+          {
+            "ticker": "MPWR",
+            "name": "Monolithic Power Systems",
+            "sector": "Information Technology",
+            "rank": 3,
+            "metric_value": 0.0
+          },
+          {
+            "ticker": "HWM",
+            "name": "Howmet Aerospace",
+            "sector": "Industrials",
+            "rank": 4,
+            "metric_value": 0.0
+          },
+          {
+            "ticker": "AVGO",
+            "name": "Broadcom",
+            "sector": "Information Technology",
+            "rank": 5,
+            "metric_value": 0.0
+          }
+        ],
+        "dropouts": [
+          {
+            "ticker": "TKO",
+            "name": "TKO Group Holdings",
+            "sector": "Communication Services",
+            "rank": 1,
+            "metric_value": 0.0
+          },
+          {
+            "ticker": "PTC",
+            "name": "PTC Inc.",
+            "sector": "Information Technology",
+            "rank": 4,
+            "metric_value": -0.208217
+          },
+          {
+            "ticker": "CSCO",
+            "name": "Cisco",
+            "sector": "Information Technology",
+            "rank": 5,
+            "metric_value": -0.348345
+          }
+        ],
+        "persistence": [
+          {
+            "ticker": "TKO",
+            "name": "TKO Group Holdings",
+            "sector": "Communication Services",
+            "days_in_top_5": 5,
+            "days_in_top_10": 8
+          },
+          {
+            "ticker": "APP",
+            "name": "AppLovin",
+            "sector": "Information Technology",
+            "days_in_top_5": 4,
+            "days_in_top_10": 6
+          },
+          {
+            "ticker": "HWM",
+            "name": "Howmet Aerospace",
+            "sector": "Industrials",
+            "days_in_top_5": 4,
+            "days_in_top_10": 4
+          },
+          {
+            "ticker": "TGT",
+            "name": "Target Corporation",
+            "sector": "Consumer Staples",
+            "days_in_top_5": 4,
+            "days_in_top_10": 4
+          },
+          {
+            "ticker": "PTC",
+            "name": "PTC Inc.",
+            "sector": "Information Technology",
+            "days_in_top_5": 3,
+            "days_in_top_10": 7
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 89,
+            "previous_rank": 349,
+            "rank_change": 260,
+            "metric_value": -4.963701
+          },
+          {
+            "ticker": "NXPI",
+            "name": "NXP Semiconductors",
+            "sector": "Information Technology",
+            "rank": 83,
+            "previous_rank": 271,
+            "rank_change": 188,
+            "metric_value": -4.902029
+          },
+          {
+            "ticker": "JBL",
+            "name": "Jabil",
+            "sector": "Information Technology",
+            "rank": 43,
+            "previous_rank": 218,
+            "rank_change": 175,
+            "metric_value": -3.427081
+          },
+          {
+            "ticker": "PLTR",
+            "name": "Palantir Technologies",
+            "sector": "Information Technology",
+            "rank": 163,
+            "previous_rank": 284,
+            "rank_change": 121,
+            "metric_value": -6.816552
+          },
+          {
+            "ticker": "MPWR",
+            "name": "Monolithic Power Systems",
+            "sector": "Information Technology",
+            "rank": 3,
+            "previous_rank": 121,
+            "rank_change": 118,
+            "metric_value": 0.0
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "HAS",
+            "name": "Hasbro",
+            "sector": "Consumer Discretionary",
+            "rank": 178,
+            "previous_rank": 63,
+            "rank_change": -115,
+            "metric_value": -7.15207
+          },
+          {
+            "ticker": "STZ",
+            "name": "Constellation Brands",
+            "sector": "Consumer Staples",
+            "rank": 201,
+            "previous_rank": 114,
+            "rank_change": -87,
+            "metric_value": -7.854178
+          },
+          {
+            "ticker": "RL",
+            "name": "Ralph Lauren Corporation",
+            "sector": "Consumer Discretionary",
+            "rank": 220,
+            "previous_rank": 136,
+            "rank_change": -84,
+            "metric_value": -8.753582
+          },
+          {
+            "ticker": "NDSN",
+            "name": "Nordson Corporation",
+            "sector": "Industrials",
+            "rank": 127,
+            "previous_rank": 45,
+            "rank_change": -82,
+            "metric_value": -5.903893
+          },
+          {
+            "ticker": "TKO",
+            "name": "TKO Group Holdings",
+            "sector": "Communication Services",
+            "rank": 81,
+            "previous_rank": 1,
+            "rank_change": -80,
+            "metric_value": -4.857879
+          }
+        ],
+        "has_previous": true
+      },
+      "Return_20D": {
+        "current": [
+          {
+            "ticker": "AXON",
+            "name": "Axon Enterprise",
+            "sector": "Industrials",
+            "rank": 1,
+            "previous_rank": 4,
+            "rank_change": 3,
+            "metric_value": 37.886192
+          },
+          {
+            "ticker": "FFIV",
+            "name": "F5, Inc.",
+            "sector": "Information Technology",
+            "rank": 2,
+            "previous_rank": 2,
+            "rank_change": 0,
+            "metric_value": 37.630824
+          },
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks",
+            "sector": "Information Technology",
+            "rank": 3,
+            "previous_rank": 1,
+            "rank_change": -2,
+            "metric_value": 37.088131
+          },
+          {
+            "ticker": "FTNT",
+            "name": "Fortinet",
+            "sector": "Information Technology",
+            "rank": 4,
+            "previous_rank": 3,
+            "rank_change": -1,
+            "metric_value": 36.165693
+          },
+          {
+            "ticker": "WDC",
+            "name": "Western Digital",
+            "sector": "Information Technology",
+            "rank": 5,
+            "previous_rank": 8,
+            "rank_change": 3,
+            "metric_value": 31.867865
+          }
+        ],
+        "new_entrants": [
+          {
+            "ticker": "WDC",
+            "name": "Western Digital",
+            "sector": "Information Technology",
+            "rank": 5,
+            "metric_value": 31.867865
+          }
+        ],
+        "dropouts": [
+          {
+            "ticker": "AKAM",
+            "name": "Akamai Technologies",
+            "sector": "Information Technology",
+            "rank": 5,
+            "metric_value": 30.375709
+          }
+        ],
+        "persistence": [
+          {
+            "ticker": "CHTR",
+            "name": "Charter Communications",
+            "sector": "Communication Services",
+            "days_in_top_5": 14,
+            "days_in_top_10": 19
+          },
+          {
+            "ticker": "FTNT",
+            "name": "Fortinet",
+            "sector": "Information Technology",
+            "days_in_top_5": 11,
+            "days_in_top_10": 13
+          },
+          {
+            "ticker": "PANW",
+            "name": "Palo Alto Networks",
+            "sector": "Information Technology",
+            "days_in_top_5": 11,
+            "days_in_top_10": 12
+          },
+          {
+            "ticker": "APP",
+            "name": "AppLovin",
+            "sector": "Information Technology",
+            "days_in_top_5": 10,
+            "days_in_top_10": 11
+          },
+          {
+            "ticker": "AKAM",
+            "name": "Akamai Technologies",
+            "sector": "Information Technology",
+            "days_in_top_5": 9,
+            "days_in_top_10": 10
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "UNH",
+            "name": "UnitedHealth Group",
+            "sector": "Health Care",
+            "rank": 174,
+            "previous_rank": 444,
+            "rank_change": 270,
+            "metric_value": -0.214341
+          },
+          {
+            "ticker": "HOOD",
+            "name": "Robinhood Markets",
+            "sector": "Financials",
+            "rank": 62,
+            "previous_rank": 328,
+            "rank_change": 266,
+            "metric_value": 4.713026
+          },
+          {
+            "ticker": "DVA",
+            "name": "DaVita",
+            "sector": "Health Care",
+            "rank": 152,
+            "previous_rank": 409,
+            "rank_change": 257,
+            "metric_value": 0.667538
+          },
+          {
+            "ticker": "QCOM",
+            "name": "Qualcomm",
+            "sector": "Information Technology",
+            "rank": 56,
+            "previous_rank": 297,
+            "rank_change": 241,
+            "metric_value": 5.13109
+          },
+          {
+            "ticker": "VLO",
+            "name": "Valero Energy",
+            "sector": "Energy",
+            "rank": 142,
+            "previous_rank": 373,
+            "rank_change": 231,
+            "metric_value": 1.1027
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "CMG",
+            "name": "Chipotle Mexican Grill",
+            "sector": "Consumer Discretionary",
+            "rank": 364,
+            "previous_rank": 149,
+            "rank_change": -215,
+            "metric_value": -6.387009
+          },
+          {
+            "ticker": "FICO",
+            "name": "Fair Isaac",
+            "sector": "Information Technology",
+            "rank": 372,
+            "previous_rank": 198,
+            "rank_change": -174,
+            "metric_value": -6.583549
+          },
+          {
+            "ticker": "TTWO",
+            "name": "Take-Two Interactive",
+            "sector": "Communication Services",
+            "rank": 324,
+            "previous_rank": 153,
+            "rank_change": -171,
+            "metric_value": -5.133646
+          },
+          {
+            "ticker": "POOL",
+            "name": "Pool Corporation",
+            "sector": "Consumer Discretionary",
+            "rank": 373,
+            "previous_rank": 205,
+            "rank_change": -168,
+            "metric_value": -6.635116
+          },
+          {
+            "ticker": "TJX",
+            "name": "TJX Companies",
+            "sector": "Consumer Discretionary",
+            "rank": 191,
+            "previous_rank": 26,
+            "rank_change": -165,
+            "metric_value": -1.069138
+          }
+        ],
+        "has_previous": true
+      },
+      "Return_60D": {
+        "current": [
+          {
+            "ticker": "CHTR",
+            "name": "Charter Communications",
+            "sector": "Communication Services",
+            "rank": 1,
+            "previous_rank": 1,
+            "rank_change": 0,
+            "metric_value": 48.477832
+          },
+          {
+            "ticker": "APP",
+            "name": "AppLovin",
+            "sector": "Information Technology",
+            "rank": 2,
+            "previous_rank": 3,
+            "rank_change": 1,
+            "metric_value": 42.769227
+          },
+          {
+            "ticker": "PTC",
+            "name": "PTC Inc.",
+            "sector": "Information Technology",
+            "rank": 3,
+            "previous_rank": 2,
+            "rank_change": -1,
+            "metric_value": 40.092603
+          },
+          {
+            "ticker": "EPAM",
+            "name": "EPAM Systems",
+            "sector": "Information Technology",
+            "rank": 4,
+            "previous_rank": 8,
+            "rank_change": 4,
+            "metric_value": 35.589681
+          },
+          {
+            "ticker": "CBOE",
+            "name": "Cboe Global Markets",
+            "sector": "Financials",
+            "rank": 5,
+            "previous_rank": 4,
+            "rank_change": -1,
+            "metric_value": 35.463235
+          }
+        ],
+        "new_entrants": [
+          {
+            "ticker": "EPAM",
+            "name": "EPAM Systems",
+            "sector": "Information Technology",
+            "rank": 4,
+            "metric_value": 35.589681
+          }
+        ],
+        "dropouts": [
+          {
+            "ticker": "HAS",
+            "name": "Hasbro",
+            "sector": "Consumer Discretionary",
+            "rank": 5,
+            "metric_value": 35.657577
+          }
+        ],
+        "persistence": [
+          {
+            "ticker": "PTC",
+            "name": "PTC Inc.",
+            "sector": "Information Technology",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "MRNA",
+            "name": "Moderna",
+            "sector": "Health Care",
+            "days_in_top_5": 17,
+            "days_in_top_10": 18
+          },
+          {
+            "ticker": "IDXX",
+            "name": "Idexx Laboratories",
+            "sector": "Health Care",
+            "days_in_top_5": 16,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "EPAM",
+            "name": "EPAM Systems",
+            "sector": "Information Technology",
+            "days_in_top_5": 13,
+            "days_in_top_10": 18
+          },
+          {
+            "ticker": "APP",
+            "name": "AppLovin",
+            "sector": "Information Technology",
+            "days_in_top_5": 7,
+            "days_in_top_10": 13
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "MPWR",
+            "name": "Monolithic Power Systems",
+            "sector": "Information Technology",
+            "rank": 81,
+            "previous_rank": 234,
+            "rank_change": 153,
+            "metric_value": 13.611515
+          },
+          {
+            "ticker": "AVGO",
+            "name": "Broadcom",
+            "sector": "Information Technology",
+            "rank": 134,
+            "previous_rank": 252,
+            "rank_change": 118,
+            "metric_value": 9.594636
+          },
+          {
+            "ticker": "KMX",
+            "name": "CarMax",
+            "sector": "Consumer Discretionary",
+            "rank": 297,
+            "previous_rank": 393,
+            "rank_change": 96,
+            "metric_value": -2.036199
+          },
+          {
+            "ticker": "PAYX",
+            "name": "Paychex",
+            "sector": "Industrials",
+            "rank": 220,
+            "previous_rank": 316,
+            "rank_change": 96,
+            "metric_value": 3.206048
+          },
+          {
+            "ticker": "ANET",
+            "name": "Arista Networks",
+            "sector": "Information Technology",
+            "rank": 150,
+            "previous_rank": 244,
+            "rank_change": 94,
+            "metric_value": 7.961862
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "WST",
+            "name": "West Pharmaceutical Services",
+            "sector": "Health Care",
+            "rank": 271,
+            "previous_rank": 194,
+            "rank_change": -77,
+            "metric_value": -0.255407
+          },
+          {
+            "ticker": "COO",
+            "name": "Cooper Companies (The)",
+            "sector": "Health Care",
+            "rank": 217,
+            "previous_rank": 146,
+            "rank_change": -71,
+            "metric_value": 3.245943
+          },
+          {
+            "ticker": "TKO",
+            "name": "TKO Group Holdings",
+            "sector": "Communication Services",
+            "rank": 109,
+            "previous_rank": 39,
+            "rank_change": -70,
+            "metric_value": 11.349687
+          },
+          {
+            "ticker": "NDSN",
+            "name": "Nordson Corporation",
+            "sector": "Industrials",
+            "rank": 280,
+            "previous_rank": 210,
+            "rank_change": -70,
+            "metric_value": -0.877357
+          },
+          {
+            "ticker": "FDS",
+            "name": "FactSet",
+            "sector": "Financials",
+            "rank": 181,
+            "previous_rank": 113,
+            "rank_change": -68,
+            "metric_value": 5.683001
+          }
+        ],
+        "has_previous": true
+      },
+      "Realized_Vol_20D": {
+        "current": [
+          {
+            "ticker": "PTC",
+            "name": "PTC Inc.",
+            "sector": "Information Technology",
+            "rank": 1,
+            "previous_rank": 1,
+            "rank_change": 0,
+            "metric_value": 3.573375
+          },
+          {
+            "ticker": "PG",
+            "name": "Procter & Gamble",
+            "sector": "Consumer Staples",
+            "rank": 2,
+            "previous_rank": 3,
+            "rank_change": 1,
+            "metric_value": 12.791239
+          },
+          {
+            "ticker": "DUK",
+            "name": "Duke Energy",
+            "sector": "Utilities",
+            "rank": 3,
+            "previous_rank": 2,
+            "rank_change": -1,
+            "metric_value": 12.954058
+          },
+          {
+            "ticker": "FE",
+            "name": "FirstEnergy",
+            "sector": "Utilities",
+            "rank": 4,
+            "previous_rank": 14,
+            "rank_change": 10,
+            "metric_value": 13.116774
+          },
+          {
+            "ticker": "BRK-B",
+            "name": "Berkshire Hathaway",
+            "sector": "Financials",
+            "rank": 5,
+            "previous_rank": 11,
+            "rank_change": 6,
+            "metric_value": 13.228921
+          }
+        ],
+        "new_entrants": [
+          {
+            "ticker": "FE",
+            "name": "FirstEnergy",
+            "sector": "Utilities",
+            "rank": 4,
+            "metric_value": 13.116774
+          },
+          {
+            "ticker": "BRK-B",
+            "name": "Berkshire Hathaway",
+            "sector": "Financials",
+            "rank": 5,
+            "metric_value": 13.228921
+          }
+        ],
+        "dropouts": [
+          {
+            "ticker": "SO",
+            "name": "Southern Company",
+            "sector": "Utilities",
+            "rank": 4,
+            "metric_value": 13.387203
+          },
+          {
+            "ticker": "WEC",
+            "name": "WEC Energy Group",
+            "sector": "Utilities",
+            "rank": 5,
+            "metric_value": 13.387243
+          }
+        ],
+        "persistence": [
+          {
+            "ticker": "PTC",
+            "name": "PTC Inc.",
+            "sector": "Information Technology",
+            "days_in_top_5": 20,
+            "days_in_top_10": 20
+          },
+          {
+            "ticker": "L",
+            "name": "Loews Corporation",
+            "sector": "Financials",
+            "days_in_top_5": 15,
+            "days_in_top_10": 19
+          },
+          {
+            "ticker": "DUK",
+            "name": "Duke Energy",
+            "sector": "Utilities",
+            "days_in_top_5": 11,
+            "days_in_top_10": 12
+          },
+          {
+            "ticker": "EVRG",
+            "name": "Evergy",
+            "sector": "Utilities",
+            "days_in_top_5": 10,
+            "days_in_top_10": 15
+          },
+          {
+            "ticker": "AES",
+            "name": "AES Corporation",
+            "sector": "Utilities",
+            "days_in_top_5": 10,
+            "days_in_top_10": 10
+          }
+        ],
+        "climbers": [
+          {
+            "ticker": "HUM",
+            "name": "Humana",
+            "sector": "Health Care",
+            "rank": 274,
+            "previous_rank": 431,
+            "rank_change": 157,
+            "metric_value": 33.245991
+          },
+          {
+            "ticker": "TJX",
+            "name": "TJX Companies",
+            "sector": "Consumer Discretionary",
+            "rank": 216,
+            "previous_rank": 357,
+            "rank_change": 141,
+            "metric_value": 29.060469
+          },
+          {
+            "ticker": "UNH",
+            "name": "UnitedHealth Group",
+            "sector": "Health Care",
+            "rank": 277,
+            "previous_rank": 403,
+            "rank_change": 126,
+            "metric_value": 33.536942
+          },
+          {
+            "ticker": "ELV",
+            "name": "Elevance Health",
+            "sector": "Health Care",
+            "rank": 248,
+            "previous_rank": 341,
+            "rank_change": 93,
+            "metric_value": 31.668087
+          },
+          {
+            "ticker": "DIS",
+            "name": "Walt Disney Company (The)",
+            "sector": "Communication Services",
+            "rank": 127,
+            "previous_rank": 206,
+            "rank_change": 79,
+            "metric_value": 24.043974
+          }
+        ],
+        "fallers": [
+          {
+            "ticker": "XYL",
+            "name": "Xylem Inc.",
+            "sector": "Industrials",
+            "rank": 199,
+            "previous_rank": 117,
+            "rank_change": -82,
+            "metric_value": 28.173877
+          },
+          {
+            "ticker": "TKO",
+            "name": "TKO Group Holdings",
+            "sector": "Communication Services",
+            "rank": 318,
+            "previous_rank": 244,
+            "rank_change": -74,
+            "metric_value": 37.019182
+          },
+          {
+            "ticker": "MGM",
+            "name": "MGM Resorts",
+            "sector": "Consumer Discretionary",
+            "rank": 279,
+            "previous_rank": 212,
+            "rank_change": -67,
+            "metric_value": 33.61182
+          },
+          {
+            "ticker": "COF",
+            "name": "Capital One",
+            "sector": "Financials",
+            "rank": 98,
+            "previous_rank": 32,
+            "rank_change": -66,
+            "metric_value": 22.354971
+          },
+          {
+            "ticker": "SYF",
+            "name": "Synchrony Financial",
+            "sector": "Financials",
+            "rank": 178,
+            "previous_rank": 113,
+            "rank_change": -65,
+            "metric_value": 26.619807
+          }
+        ],
+        "has_previous": true
+      },
+      "ATR_14_Pct": {
+        "current": [],
+        "new_entrants": [],
+        "dropouts": [],
+        "persistence": [],
+        "climbers": [],
+        "fallers": [],
+        "has_previous": false
+      },
+      "Volume_Ratio_20D_60D": {
+        "current": [],
+        "new_entrants": [],
+        "dropouts": [],
+        "persistence": [],
+        "climbers": [],
+        "fallers": [],
+        "has_previous": false
+      }
+    },
+    "artifact_path": "leaderboards/sp500/lookback_252.parquet"
+  },
+  "leaders": {
+    "top_by_primary_metric": [
+      {
+        "Ticker": "MPC",
+        "Name": "Marathon Petroleum",
+        "Sector": "Energy",
+        "SubIndustry": "Oil & Gas Refining & Marketing",
+        "Annualized Sharpe": "2.1477",
+        "Sortino Ratio": "3.3090",
+        "Mean Daily Return": "0.003261",
+        "Daily Volatility (Std)": "0.0241",
+        "CAGR": "1.1060",
+        "Max Drawdown": "-0.3085"
+      },
+      {
+        "Ticker": "VLO",
+        "Name": "Valero Energy",
+        "Sector": "Energy",
+        "SubIndustry": "Oil & Gas Refining & Marketing",
+        "Annualized Sharpe": "2.1294",
+        "Sortino Ratio": "3.3091",
+        "Mean Daily Return": "0.003374",
+        "Daily Volatility (Std)": "0.0251",
+        "CAGR": "1.1523",
+        "Max Drawdown": "-0.2975"
+      },
+      {
+        "Ticker": "PSX",
+        "Name": "Phillips 66",
+        "Sector": "Energy",
+        "SubIndustry": "Oil & Gas Refining & Marketing",
+        "Annualized Sharpe": "2.0724",
+        "Sortino Ratio": "3.2849",
+        "Mean Daily Return": "0.002722",
+        "Daily Volatility (Std)": "0.0209",
+        "CAGR": "0.8744",
+        "Max Drawdown": "-0.2265"
+      },
+      {
+        "Ticker": "PANW",
+        "Name": "Palo Alto Networks",
+        "Sector": "Information Technology",
+        "SubIndustry": "Systems Software",
+        "Annualized Sharpe": "1.9421",
+        "Sortino Ratio": "3.2687",
+        "Mean Daily Return": "0.004285",
+        "Daily Volatility (Std)": "0.0350",
+        "CAGR": "1.5161",
+        "Max Drawdown": "-0.2694"
+      },
+      {
+        "Ticker": "DGX",
+        "Name": "Quest Diagnostics",
+        "Sector": "Health Care",
+        "SubIndustry": "Health Care Services",
+        "Annualized Sharpe": "1.9396",
+        "Sortino Ratio": "3.6464",
+        "Mean Daily Return": "0.001841",
+        "Daily Volatility (Std)": "0.0151",
+        "CAGR": "0.5430",
+        "Max Drawdown": "-0.1194"
+      }
+    ],
+    "top_by_sortino": [
+      {
+        "Ticker": "MRNA",
+        "Name": "Moderna",
+        "Sector": "Health Care",
+        "SubIndustry": "Biotechnology",
+        "Annualized Sharpe": "1.6228",
+        "Sortino Ratio": "6.2095",
+        "Mean Daily Return": "0.012587",
+        "Daily Volatility (Std)": "0.1231",
+        "CAGR": "6.8850",
+        "Max Drawdown": "-0.3416"
+      },
+      {
+        "Ticker": "DGX",
+        "Name": "Quest Diagnostics",
+        "Sector": "Health Care",
+        "SubIndustry": "Health Care Services",
+        "Annualized Sharpe": "1.9396",
+        "Sortino Ratio": "3.6464",
+        "Mean Daily Return": "0.001841",
+        "Daily Volatility (Std)": "0.0151",
+        "CAGR": "0.5430",
+        "Max Drawdown": "-0.1194"
+      },
+      {
+        "Ticker": "VLO",
+        "Name": "Valero Energy",
+        "Sector": "Energy",
+        "SubIndustry": "Oil & Gas Refining & Marketing",
+        "Annualized Sharpe": "2.1294",
+        "Sortino Ratio": "3.3091",
+        "Mean Daily Return": "0.003374",
+        "Daily Volatility (Std)": "0.0251",
+        "CAGR": "1.1523",
+        "Max Drawdown": "-0.2975"
+      },
+      {
+        "Ticker": "MPC",
+        "Name": "Marathon Petroleum",
+        "Sector": "Energy",
+        "SubIndustry": "Oil & Gas Refining & Marketing",
+        "Annualized Sharpe": "2.1477",
+        "Sortino Ratio": "3.3090",
+        "Mean Daily Return": "0.003261",
+        "Daily Volatility (Std)": "0.0241",
+        "CAGR": "1.1060",
+        "Max Drawdown": "-0.3085"
+      },
+      {
+        "Ticker": "PSX",
+        "Name": "Phillips 66",
+        "Sector": "Energy",
+        "SubIndustry": "Oil & Gas Refining & Marketing",
+        "Annualized Sharpe": "2.0724",
+        "Sortino Ratio": "3.2849",
+        "Mean Daily Return": "0.002722",
+        "Daily Volatility (Std)": "0.0209",
+        "CAGR": "0.8744",
+        "Max Drawdown": "-0.2265"
+      }
+    ],
+    "top_by_cagr": [
+      {
+        "Ticker": "MRNA",
+        "Name": "Moderna",
+        "Sector": "Health Care",
+        "SubIndustry": "Biotechnology",
+        "Annualized Sharpe": "1.6228",
+        "Sortino Ratio": "6.2095",
+        "Mean Daily Return": "0.012587",
+        "Daily Volatility (Std)": "0.1231",
+        "CAGR": "6.8850",
+        "Max Drawdown": "-0.3416"
+      },
+      {
+        "Ticker": "MU",
+        "Name": "Micron Technology",
+        "Sector": "Information Technology",
+        "SubIndustry": "Semiconductors",
+        "Annualized Sharpe": "1.8471",
+        "Sortino Ratio": "2.9885",
+        "Mean Daily Return": "0.006527",
+        "Daily Volatility (Std)": "0.0561",
+        "CAGR": "2.4765",
+        "Max Drawdown": "-0.5101"
+      },
+      {
+        "Ticker": "DELL",
+        "Name": "Dell Technologies",
+        "Sector": "Information Technology",
+        "SubIndustry": "Technology Hardware, Storage & Peripherals",
+        "Annualized Sharpe": "1.6318",
+        "Sortino Ratio": "2.8208",
+        "Mean Daily Return": "0.005623",
+        "Daily Volatility (Std)": "0.0547",
+        "CAGR": "1.8568",
+        "Max Drawdown": "-0.5275"
+      },
+      {
+        "Ticker": "AMD",
+        "Name": "Advanced Micro Devices",
+        "Sector": "Information Technology",
+        "SubIndustry": "Semiconductors",
+        "Annualized Sharpe": "1.5827",
+        "Sortino Ratio": "2.4242",
+        "Mean Daily Return": "0.004924",
+        "Daily Volatility (Std)": "0.0494",
+        "CAGR": "1.5318",
+        "Max Drawdown": "-0.3773"
+      },
+      {
+        "Ticker": "PANW",
+        "Name": "Palo Alto Networks",
+        "Sector": "Information Technology",
+        "SubIndustry": "Systems Software",
+        "Annualized Sharpe": "1.9421",
+        "Sortino Ratio": "3.2687",
+        "Mean Daily Return": "0.004285",
+        "Daily Volatility (Std)": "0.0350",
+        "CAGR": "1.5161",
+        "Max Drawdown": "-0.2694"
+      }
+    ],
+    "worst_by_max_drawdown": [
+      {
+        "Ticker": "TTD",
+        "Name": "Trade Desk (The)",
+        "Sector": "Communication Services",
+        "SubIndustry": "Advertising",
+        "Annualized Sharpe": "-1.2273",
+        "Sortino Ratio": "-1.6709",
+        "Mean Daily Return": "-0.002979",
+        "Daily Volatility (Std)": "0.0385",
+        "CAGR": "-0.6081",
+        "Max Drawdown": "-0.7028"
+      },
+      {
+        "Ticker": "APP",
+        "Name": "AppLovin",
+        "Sector": "Information Technology",
+        "SubIndustry": "Application Software",
+        "Annualized Sharpe": "-0.1378",
+        "Sortino Ratio": "-0.1971",
+        "Mean Daily Return": "-0.000442",
+        "Daily Volatility (Std)": "0.0509",
+        "CAGR": "-0.3529",
+        "Max Drawdown": "-0.6885"
+      },
+      {
+        "Ticker": "FICO",
+        "Name": "Fair Isaac",
+        "Sector": "Information Technology",
+        "SubIndustry": "Application Software",
+        "Annualized Sharpe": "-1.2706",
+        "Sortino Ratio": "-1.5330",
+        "Mean Daily Return": "-0.003226",
+        "Daily Volatility (Std)": "0.0403",
+        "CAGR": "-0.6420",
+        "Max Drawdown": "-0.6656"
+      },
+      {
+        "Ticker": "COIN",
+        "Name": "Coinbase",
+        "Sector": "Financials",
+        "SubIndustry": "Financial Exchanges & Data",
+        "Annualized Sharpe": "-0.9058",
+        "Sortino Ratio": "-1.3254",
+        "Mean Daily Return": "-0.002686",
+        "Daily Volatility (Std)": "0.0471",
+        "CAGR": "-0.6132",
+        "Max Drawdown": "-0.6617"
+      },
+      {
+        "Ticker": "FIS",
+        "Name": "Fidelity National Information Services",
+        "Sector": "Financials",
+        "SubIndustry": "Transaction & Payment Processing Services",
+        "Annualized Sharpe": "-2.0843",
+        "Sortino Ratio": "-2.4539",
+        "Mean Daily Return": "-0.003632",
+        "Daily Volatility (Std)": "0.0277",
+        "CAGR": "-0.6376",
+        "Max Drawdown": "-0.6608"
+      }
+    ],
+    "top_by_volatility": [
+      {
+        "Ticker": "MRNA",
+        "Name": "Moderna",
+        "Sector": "Health Care",
+        "SubIndustry": "Biotechnology",
+        "Annualized Sharpe": "1.6228",
+        "Sortino Ratio": "6.2095",
+        "Mean Daily Return": "0.012587",
+        "Daily Volatility (Std)": "0.1231",
+        "CAGR": "6.8850",
+        "Max Drawdown": "-0.3416"
+      },
+      {
+        "Ticker": "SMCI",
+        "Name": "Supermicro",
+        "Sector": "Information Technology",
+        "SubIndustry": "Technology Hardware, Storage & Peripherals",
+        "Annualized Sharpe": "0.3478",
+        "Sortino Ratio": "0.5098",
+        "Mean Daily Return": "0.001339",
+        "Daily Volatility (Std)": "0.0611",
+        "CAGR": "-0.1343",
+        "Max Drawdown": "-0.5796"
+      },
+      {
+        "Ticker": "MU",
+        "Name": "Micron Technology",
+        "Sector": "Information Technology",
+        "SubIndustry": "Semiconductors",
+        "Annualized Sharpe": "1.8471",
+        "Sortino Ratio": "2.9885",
+        "Mean Daily Return": "0.006527",
+        "Daily Volatility (Std)": "0.0561",
+        "CAGR": "2.4765",
+        "Max Drawdown": "-0.5101"
+      },
+      {
+        "Ticker": "INTC",
+        "Name": "Intel",
+        "Sector": "Information Technology",
+        "SubIndustry": "Semiconductors",
+        "Annualized Sharpe": "0.9922",
+        "Sortino Ratio": "1.5016",
+        "Mean Daily Return": "0.003455",
+        "Daily Volatility (Std)": "0.0553",
+        "CAGR": "0.6180",
+        "Max Drawdown": "-0.6362"
+      },
+      {
+        "Ticker": "DELL",
+        "Name": "Dell Technologies",
+        "Sector": "Information Technology",
+        "SubIndustry": "Technology Hardware, Storage & Peripherals",
+        "Annualized Sharpe": "1.6318",
+        "Sortino Ratio": "2.8208",
+        "Mean Daily Return": "0.005623",
+        "Daily Volatility (Std)": "0.0547",
+        "CAGR": "1.8568",
+        "Max Drawdown": "-0.5275"
+      }
+    ]
+  },
+  "sector_summary": {
+    "available": true,
+    "metric": "Annualized Sharpe",
+    "best_by_mean": [
+      {
+        "Sector": "Energy",
+        "mean": 0.885,
+        "median": 0.8875,
+        "count": 21
+      },
+      {
+        "Sector": "Health Care",
+        "mean": 0.5742,
+        "median": 0.7125,
+        "count": 58
+      },
+      {
+        "Sector": "Information Technology",
+        "mean": 0.4985,
+        "median": 0.6428,
+        "count": 68
+      },
+      {
+        "Sector": "Real Estate",
+        "mean": 0.3389,
+        "median": 0.2803,
+        "count": 29
+      },
+      {
+        "Sector": "Materials",
+        "mean": 0.3336,
+        "median": 0.377,
+        "count": 26
+      }
+    ],
+    "worst_by_mean": [
+      {
+        "Sector": "Consumer Discretionary",
+        "mean": -0.0709,
+        "median": -0.0492,
+        "count": 50
+      },
+      {
+        "Sector": "Communication Services",
+        "mean": 0.0564,
+        "median": 0.0683,
+        "count": 20
+      },
+      {
+        "Sector": "Financials",
+        "mean": 0.0771,
+        "median": 0.0031,
+        "count": 75
+      },
+      {
+        "Sector": "Utilities",
+        "mean": 0.2168,
+        "median": 0.2545,
+        "count": 30
+      },
+      {
+        "Sector": "Consumer Staples",
+        "mean": 0.27,
+        "median": 0.3053,
+        "count": 35
+      }
+    ]
+  },
+  "reconstruction_note": "Reconstructed after the fact from the currently published price history, restricted to observations through the report date and the latest available archived constituent metadata no later than that date. Historical membership and provider revisions are not independently verified; this is not a contemporaneously published report."
+}
